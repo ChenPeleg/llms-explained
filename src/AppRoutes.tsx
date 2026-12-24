@@ -3,7 +3,6 @@ import { Routes, Route } from 'react-router';
 import HomePage from './pages/HomePage';
 import TokenizationPage from './pages/TokenizationPage';
 import EmbeddingsPage from './pages/EmbeddingsPage';
-import TransformerPage from './pages/TransformerPage';
 import TrainingPage from './pages/TrainingPage';
 import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
@@ -18,9 +17,6 @@ import Word2VecPage from './pages/embeddings/Word2VecPage';
 import PositionalEncodingsPage from './pages/embeddings/PositionalEncodingsPage';
 import CosineSimilarityPage from './pages/embeddings/CosineSimilarityPage';
 import ContextualEmbeddingsPage from './pages/embeddings/ContextualEmbeddingsPage';
-import EncoderPage from './pages/transformer/EncoderPage';
-import DecoderPage from './pages/transformer/DecoderPage';
-import FeedForwardPage from './pages/transformer/FeedForwardPage';
 import NextTokenPage from './pages/training/NextTokenPage';
 import MaskedLMPage from './pages/training/MaskedLMPage';
 import LossPage from './pages/training/LossPage';
@@ -77,12 +73,6 @@ export function AppRoutes() {
                         path="contextual-embeddings"
                         element={<ContextualEmbeddingsPage />}
                     />
-                </Route>
-                <Route path="/transformer">
-                    <Route index element={<TransformerPage />} />
-                    <Route path="encoder" element={<EncoderPage />} />
-                    <Route path="decoder" element={<DecoderPage />} />
-                    <Route path="feed-forward" element={<FeedForwardPage />} />
                 </Route>
                 <Route path="/training">
                     <Route index element={<TrainingPage />} />

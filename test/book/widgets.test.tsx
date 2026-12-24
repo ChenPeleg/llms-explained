@@ -56,3 +56,14 @@ describe('demos', () => {
         expect(screen.getByText('למה צריך חופשה?')).toBeTruthy();
     });
 });
+
+it('parameter counter reproduces the published GPT sizes', async () => {
+    const { default: ParameterCounter } =
+        await import('../../src/book/widgets/ParameterCounter');
+    show(<ParameterCounter />);
+    expect(screen.getByText('124.4 M')).toBeTruthy();
+    await userEvent.click(screen.getByRole('button', { name: 'GPT-2 XL' }));
+    expect(screen.getByText('1.56 B')).toBeTruthy();
+    await userEvent.click(screen.getByRole('button', { name: 'GPT-3' }));
+    expect(screen.getByText(/^17[45]\.\d+ B$/)).toBeTruthy();
+});
