@@ -94,6 +94,14 @@ describe.each(Object.entries(files))('%s', (file, source) => {
         }
     });
 
+    it('writes number pairs as formulas, since right-to-left text flips them', () => {
+        if (!file.includes('/he/')) return;
+        const text = prose
+            .replace(/^\$\$$[\s\S]*?^\$\$$/gm, '')
+            .replace(/\$[^$\n]+\$/g, '');
+        expect(text).not.toMatch(/\(-?[\d.]+(, ?-?[\d.]+)+\)/);
+    });
+
     it('has the same structure in English and Hebrew', () => {
         const other = file.includes('/en/')
             ? file.replace('/en/', '/he/')

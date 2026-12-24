@@ -4,7 +4,6 @@ import HomePage from './pages/HomePage';
 import TokenizationPage from './pages/TokenizationPage';
 import EmbeddingsPage from './pages/EmbeddingsPage';
 import TransformerPage from './pages/TransformerPage';
-import AttentionPage from './pages/AttentionPage';
 import TrainingPage from './pages/TrainingPage';
 import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
@@ -22,9 +21,6 @@ import ContextualEmbeddingsPage from './pages/embeddings/ContextualEmbeddingsPag
 import EncoderPage from './pages/transformer/EncoderPage';
 import DecoderPage from './pages/transformer/DecoderPage';
 import FeedForwardPage from './pages/transformer/FeedForwardPage';
-import SelfAttentionPage from './pages/attention/SelfAttentionPage';
-import MultiHeadPage from './pages/attention/MultiHeadPage';
-import KVCachePage from './pages/attention/KVCachePage';
 import NextTokenPage from './pages/training/NextTokenPage';
 import MaskedLMPage from './pages/training/MaskedLMPage';
 import LossPage from './pages/training/LossPage';
@@ -87,15 +83,6 @@ export function AppRoutes() {
                     <Route path="encoder" element={<EncoderPage />} />
                     <Route path="decoder" element={<DecoderPage />} />
                     <Route path="feed-forward" element={<FeedForwardPage />} />
-                </Route>
-                <Route path="/attention">
-                    <Route index element={<AttentionPage />} />
-                    <Route
-                        path="self-attention"
-                        element={<SelfAttentionPage />}
-                    />
-                    <Route path="multi-head" element={<MultiHeadPage />} />
-                    <Route path="kv-cache" element={<KVCachePage />} />
                 </Route>
                 <Route path="/training">
                     <Route index element={<TrainingPage />} />

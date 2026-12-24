@@ -117,7 +117,8 @@ export const Choice = <T extends string | number>({
                         : 'bg-gray-100 hover:bg-gray-200 dark:bg-gray-700 dark:hover:bg-gray-600'
                 }`}
             >
-                {option.label}
+                {/* bdi keeps labels such as "16-bit" readable in RTL. */}
+                <bdi>{option.label}</bdi>
             </button>
         ))}
     </div>
