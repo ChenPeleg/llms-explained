@@ -21,7 +21,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Deepen Embeddings
 - [x] Deepen Pre-Transformer Techniques
 - [x] Deepen Training
-- [ ] Deepen Inference
+- [x] Deepen Inference
 - [ ] Deepen Scaling Laws
 - [ ] Deepen Fine-Tuning
 - [ ] New chapter: Math foundations
