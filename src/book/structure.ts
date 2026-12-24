@@ -149,6 +149,44 @@ export const PARTS: Part[] = [
         ],
     },
     {
+        title: text('The basics', 'היסודות'),
+        chapters: [
+            {
+                id: 'math',
+                emoji: '🧮',
+                title: text('The Math You Need', 'המתמטיקה שצריך'),
+                description: text(
+                    'Vectors, matrices, slopes and probability, in pictures you can move.',
+                    'וקטורים, מטריצות, שיפועים והסתברות, בתמונות שאפשר להזיז.'
+                ),
+                sections: [
+                    { slug: 'vectors', title: text('Vectors', 'וקטורים') },
+                    {
+                        slug: 'dot-product',
+                        title: text('The Dot Product', 'המכפלה הסקלרית'),
+                    },
+                    { slug: 'matrices', title: text('Matrices', 'מטריצות') },
+                    { slug: 'slopes', title: text('Slopes', 'שיפועים') },
+                    {
+                        slug: 'probability',
+                        title: text('Probability', 'הסתברות'),
+                    },
+                    {
+                        slug: 'logarithms',
+                        title: text(
+                            'Logarithms and Entropy',
+                            'לוגריתמים ואנטרופיה'
+                        ),
+                    },
+                    {
+                        slug: 'neural-network',
+                        title: text('A Neural Network', 'רשת נוירונים'),
+                    },
+                ],
+            },
+        ],
+    },
+    {
         title: text(
             'From text to numbers',
             'מטקסט למספרים',
