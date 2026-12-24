@@ -1,13 +1,9 @@
 import { lazy } from 'react';
 import { Routes, Route } from 'react-router';
 import HomePage from './pages/HomePage';
-import TrainingPage from './pages/TrainingPage';
 import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
 import FineTuningPage from './pages/FineTuningPage';
-import NextTokenPage from './pages/training/NextTokenPage';
-import MaskedLMPage from './pages/training/MaskedLMPage';
-import LossPage from './pages/training/LossPage';
 import TemperaturePage from './pages/inference/TemperaturePage';
 import TopKPPage from './pages/inference/TopKPPage';
 import BeamSearchPage from './pages/inference/BeamSearchPage';
@@ -26,12 +22,6 @@ export function AppRoutes() {
         <Routes>
             <Route element={<MainLayout />}>
                 <Route path="/" element={<HomePage />} />
-                <Route path="/training">
-                    <Route index element={<TrainingPage />} />
-                    <Route path="next-token" element={<NextTokenPage />} />
-                    <Route path="masked-lm" element={<MaskedLMPage />} />
-                    <Route path="loss" element={<LossPage />} />
-                </Route>
                 <Route path="/inference">
                     <Route index element={<InferencePage />} />
                     <Route path="temperature" element={<TemperaturePage />} />

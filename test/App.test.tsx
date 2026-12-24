@@ -30,11 +30,6 @@ describe('App', () => {
         expect(screen.getAllByText('LLMs מוסבר').length).toBeGreaterThan(0);
     });
 
-    it('renders the next-token sub-page at "/training/next-token"', () => {
-        renderApp('/training/next-token');
-        expectPageHeading('מודל שפה סיבתי');
-    });
-
     it('renders the temperature sub-page at "/inference/temperature"', () => {
         renderApp('/inference/temperature');
         expectPageHeading('סקיילינג טמפרטורה');

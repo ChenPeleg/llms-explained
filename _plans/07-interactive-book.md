@@ -20,7 +20,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Deepen Tokenization
 - [x] Deepen Embeddings
 - [x] Deepen Pre-Transformer Techniques
-- [ ] Deepen Training
+- [x] Deepen Training
 - [ ] Deepen Inference
 - [ ] Deepen Scaling Laws
 - [ ] Deepen Fine-Tuning
