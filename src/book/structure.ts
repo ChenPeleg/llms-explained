@@ -725,6 +725,40 @@ export const PARTS: Part[] = [
                 ],
             },
             {
+                id: 'agents',
+                emoji: '🤖',
+                title: text(
+                    'Retrieval, Tools and Agents',
+                    'אחזור, כלים וסוכנים'
+                ),
+                description: text(
+                    'Giving a model an open book, a calculator and the ability to act.',
+                    'לתת למודל ספר פתוח, מחשבון ויכולת לפעול.'
+                ),
+                sections: [
+                    {
+                        slug: 'retrieval',
+                        title: text('Retrieval (RAG)', 'אחזור (RAG)'),
+                    },
+                    {
+                        slug: 'chunking',
+                        title: text(
+                            'Splitting and Searching Well',
+                            'לחלק ולחפש היטב'
+                        ),
+                    },
+                    { slug: 'tools', title: text('Tools', 'כלים') },
+                    {
+                        slug: 'agent-loop',
+                        title: text('The Agent Loop', 'לולאת הסוכן'),
+                    },
+                    {
+                        slug: 'memory-and-teams',
+                        title: text('Memory and Teams', 'זיכרון וצוותים'),
+                    },
+                ],
+            },
+            {
                 id: 'serving',
                 emoji: '🚀',
                 title: text('Serving and Quantization', 'הגשה וקוונטיזציה'),

@@ -30,7 +30,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Serving and quantization
 - [x] New chapter: Evaluation
 - [x] New chapter: Alignment and safety
-- [ ] New chapter: Retrieval, tools and agents
+- [x] New chapter: Retrieval, tools and agents
 - [ ] New chapter: Reasoning models
 - [ ] New chapter: Multimodal models
 - [ ] New chapter: Interpretability
