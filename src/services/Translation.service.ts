@@ -24,12 +24,14 @@ export class TranslationService extends AbstractBaseService {
      * Translate a key to the specified language
      * @param key - Translation key
      * @param lang - Target language (Language.Hebrew | Language.English | Language.Arabic)
-     * @returns Translated string or the key itself if translation not found
+     * @returns Translated string falling back to English and then to the key itself
      */
     public t(key: string, lang: Language): string {
-        const translation = this.translations[lang]?.[key];
+        // Not every text is translated to every language yet
+        const translation =
+            this.translations[lang]?.[key] ??
+            this.translations[Language.English][key];
 
-        // Return translation if found, otherwise return the key itself
         return translation ?? key;
     }
 

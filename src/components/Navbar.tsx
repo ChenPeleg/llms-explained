@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router';
+import BookNav from '../book/BookNav';
 import { useTheme } from '../hooks/useTheme';
 import { useTranslate } from '../hooks/useTranslate';
 import LanguageSwitcher from './LanguageSwitcher';
@@ -79,27 +80,6 @@ const Navbar = () => {
     const { t } = useTranslate();
     const [mobileOpen, setMobileOpen] = useState(false);
 
-    const NAV_LINKS = [
-        { to: '/', label: t('nav_home'), end: true },
-        { to: '/tokenization', label: t('nav_tokenization') },
-        { to: '/embeddings', label: t('nav_embeddings') },
-        { to: '/transformer', label: t('nav_transformer') },
-        { to: '/attention', label: t('nav_attention') },
-        {
-            to: '/pre-transformer-techniques',
-            label: t('nav_pre_transformer'),
-        },
-        { to: '/training', label: t('nav_training') },
-        { to: '/inference', label: t('nav_inference') },
-        { to: '/scaling', label: t('nav_scaling') },
-        { to: '/finetuning', label: t('nav_finetuning') },
-    ];
-
-    const linkClass = ({ isActive }: { isActive: boolean }) =>
-        isActive
-            ? 'text-blue-600 dark:text-blue-400 font-semibold'
-            : 'text-gray-600 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400 transition-colors';
-
     return (
         <header className="sticky top-0 z-50 bg-white shadow-sm dark:bg-gray-900 dark:shadow-gray-700">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -111,22 +91,6 @@ const Navbar = () => {
                     >
                         {t('app_title')}
                     </NavLink>
-
-                    {/* Desktop nav */}
-                    <nav
-                        className="hidden items-center gap-5 lg:flex"
-                        aria-label="Main navigation"
-                    >
-                        {NAV_LINKS.slice(1).map((link) => (
-                            <NavLink
-                                key={link.to}
-                                to={link.to}
-                                className={linkClass}
-                            >
-                                {link.label}
-                            </NavLink>
-                        ))}
-                    </nav>
 
                     {/* Right controls */}
                     <div className="flex items-center gap-2">
@@ -145,7 +109,7 @@ const Navbar = () => {
                         {/* Mobile menu button */}
                         <button
                             type="button"
-                            className="rounded-md p-2 text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700 lg:hidden"
+                            className="rounded-md p-2 text-gray-600 hover:bg-gray-100 lg:hidden dark:text-gray-300 dark:hover:bg-gray-700"
                             onClick={() => setMobileOpen((o) => !o)}
                             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
                             aria-expanded={mobileOpen}
@@ -159,29 +123,10 @@ const Navbar = () => {
             {/* Mobile dropdown */}
             {mobileOpen && (
                 <nav
-                    className="border-t border-gray-200 bg-white px-4 py-3 dark:border-gray-700 dark:bg-gray-900 lg:hidden"
+                    className="max-h-[calc(100vh-3.5rem)] overflow-y-auto border-t border-gray-200 bg-white px-4 py-3 lg:hidden dark:border-gray-700 dark:bg-gray-900"
                     aria-label="Mobile navigation"
                 >
-                    <ul className="space-y-2">
-                        {NAV_LINKS.map((link) => (
-                            <li key={link.to}>
-                                <NavLink
-                                    to={link.to}
-                                    end={link.end}
-                                    className={({ isActive }) =>
-                                        `block rounded-md px-3 py-2 text-sm ${
-                                            isActive
-                                                ? 'bg-blue-50 text-blue-600 font-semibold dark:bg-blue-900/30 dark:text-blue-400'
-                                                : 'text-gray-700 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-800'
-                                        }`
-                                    }
-                                    onClick={() => setMobileOpen(false)}
-                                >
-                                    {link.label}
-                                </NavLink>
-                            </li>
-                        ))}
-                    </ul>
+                    <BookNav onNavigate={() => setMobileOpen(false)} />
                 </nav>
             )}
         </header>
