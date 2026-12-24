@@ -1,17 +1,11 @@
 import { lazy } from 'react';
 import { Routes, Route } from 'react-router';
 import HomePage from './pages/HomePage';
-import EmbeddingsPage from './pages/EmbeddingsPage';
 import TrainingPage from './pages/TrainingPage';
 import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
 import FineTuningPage from './pages/FineTuningPage';
 import PreTransformerTechniquesPage from './pages/PreTransformerTechniquesPage';
-import OneHotPage from './pages/embeddings/OneHotPage';
-import Word2VecPage from './pages/embeddings/Word2VecPage';
-import PositionalEncodingsPage from './pages/embeddings/PositionalEncodingsPage';
-import CosineSimilarityPage from './pages/embeddings/CosineSimilarityPage';
-import ContextualEmbeddingsPage from './pages/embeddings/ContextualEmbeddingsPage';
 import NextTokenPage from './pages/training/NextTokenPage';
 import MaskedLMPage from './pages/training/MaskedLMPage';
 import LossPage from './pages/training/LossPage';
@@ -33,23 +27,6 @@ export function AppRoutes() {
         <Routes>
             <Route element={<MainLayout />}>
                 <Route path="/" element={<HomePage />} />
-                <Route path="/embeddings">
-                    <Route index element={<EmbeddingsPage />} />
-                    <Route path="one-hot" element={<OneHotPage />} />
-                    <Route path="word2vec" element={<Word2VecPage />} />
-                    <Route
-                        path="positional-encodings"
-                        element={<PositionalEncodingsPage />}
-                    />
-                    <Route
-                        path="cosine-similarity"
-                        element={<CosineSimilarityPage />}
-                    />
-                    <Route
-                        path="contextual-embeddings"
-                        element={<ContextualEmbeddingsPage />}
-                    />
-                </Route>
                 <Route path="/training">
                     <Route index element={<TrainingPage />} />
                     <Route path="next-token" element={<NextTokenPage />} />

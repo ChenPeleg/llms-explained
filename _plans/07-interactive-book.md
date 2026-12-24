@@ -18,7 +18,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Deepen Attention
 - [x] Deepen Transformer
 - [x] Deepen Tokenization
-- [ ] Deepen Embeddings
+- [x] Deepen Embeddings
 - [ ] Deepen Pre-Transformer Techniques
 - [ ] Deepen Training
 - [ ] Deepen Inference

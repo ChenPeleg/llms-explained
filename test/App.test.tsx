@@ -30,11 +30,6 @@ describe('App', () => {
         expect(screen.getAllByText('LLMs מוסבר').length).toBeGreaterThan(0);
     });
 
-    it('renders the word2vec sub-page at "/embeddings/word2vec"', () => {
-        renderApp('/embeddings/word2vec');
-        expectPageHeading('Word2Vec');
-    });
-
     it('renders the next-token sub-page at "/training/next-token"', () => {
         renderApp('/training/next-token');
         expectPageHeading('מודל שפה סיבתי');
