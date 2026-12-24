@@ -1,6 +1,6 @@
 # LLMs Explained
 
-A frontend-only educational app about Large Language Models, deployed to GitHub Pages.
+A frontend-only interactive book about Large Language Models, deployed to GitHub Pages.
 
 ## About
 
@@ -18,6 +18,12 @@ This app helps developers and technically curious people understand how LLMs wor
 ## Live App
 
 [https://chenpeleg.github.io/llms-explained/](https://chenpeleg.github.io/llms-explained/)
+
+## Writing content
+
+The table of contents is `src/book/structure.ts` and the text is Markdown in `src/content`.
+See [src/content/README.md](src/content/README.md) for the syntax and how to add demos.
+Progress and next steps are tracked in [_plans/07-interactive-book.md](_plans/07-interactive-book.md).
 
 ## Development
 

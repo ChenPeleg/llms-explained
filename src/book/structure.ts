@@ -1,0 +1,386 @@
+import type { Localized } from './localized';
+
+export interface Section {
+    slug: string;
+    title: Localized;
+}
+
+export interface Chapter {
+    id: string;
+    emoji: string;
+    title: Localized;
+    description: Localized;
+    sections: Section[];
+}
+
+export interface Part {
+    title: Localized;
+    chapters: Chapter[];
+}
+
+const text = (en: string, he: string, ar?: string): Localized => ({
+    en,
+    he,
+    ar,
+});
+
+/**
+ * Table of contents. Drives routes, sidebar, home page and prev/next links.
+ * A page's text lives in src/content/<language>/<chapter id>/<slug>.md, and a
+ * chapter's opening page in index.md.
+ */
+export const PARTS: Part[] = [
+    {
+        title: text('How we got here', 'איך הגענו לכאן', 'كيف وصلنا إلى هنا'),
+        chapters: [
+            {
+                id: 'history',
+                emoji: '🕰️',
+                title: text(
+                    'A History of Language AI',
+                    'היסטוריה של בינה לשונית'
+                ),
+                description: text(
+                    'Neural networks, language processing, winters and breakthroughs: eighty years in one story.',
+                    'רשתות נוירונים, עיבוד שפה, חורפים ופריצות דרך: שמונים שנה בסיפור אחד.'
+                ),
+                sections: [],
+            },
+            {
+                id: 'pre-transformer-techniques',
+                emoji: '🧠',
+                title: text(
+                    'Pre-Transformer Techniques',
+                    'טכניקות טרום-טרנספורמר',
+                    'تقنيات ما قبل المحوّل'
+                ),
+                description: text(
+                    'N-grams, RNNs, LSTMs, and seq2seq methods that shaped the path to Transformers.',
+                    'N-gram, RNN, LSTM ו-seq2seq שעיצבו את הדרך למהפכת הטרנספורמר.',
+                    'نماذج n-gram وRNN وLSTM وseq2seq التي مهّدت لفهم القفزة التي أحدثها المحوّل.'
+                ),
+                sections: [],
+            },
+        ],
+    },
+    {
+        title: text(
+            'From text to numbers',
+            'מטקסט למספרים',
+            'من النص إلى الأرقام'
+        ),
+        chapters: [
+            {
+                id: 'tokenization',
+                emoji: '✂️',
+                title: text('Tokenization', 'טוקניזציה', 'التوكنة'),
+                description: text(
+                    'How raw text is split into tokens using algorithms like BPE and WordPiece.',
+                    'כיצד טקסט גולמי מפוצל לטוקנים באמצעות אלגוריתמים כגון BPE ו-WordPiece.'
+                ),
+                sections: [
+                    {
+                        slug: 'subword-algorithms',
+                        title: text(
+                            'Subword Algorithms',
+                            'אלגוריתמי תת-מילים',
+                            'خوارزميات الوحدات الفرعية'
+                        ),
+                    },
+                    {
+                        slug: 'model-tokenizers',
+                        title: text(
+                            'Real Model Tokenizers',
+                            'טוקנייזרים של מודלים אמיתיים',
+                            'مرمّزات النماذج الحقيقية'
+                        ),
+                    },
+                    {
+                        slug: 'multilingual-edge-cases',
+                        title: text(
+                            'Multilingual & Edge Cases',
+                            'רב-לשוני ומקרי קצה',
+                            'تعدد اللغات والحالات الطرفية'
+                        ),
+                    },
+                    {
+                        slug: 'prompt-engineering-implications',
+                        title: text(
+                            'Prompt Engineering Implications',
+                            'השלכות על כתיבת פרומפטים',
+                            'آثار هندسة المطالبات'
+                        ),
+                    },
+                ],
+            },
+            {
+                id: 'embeddings',
+                emoji: '🔢',
+                title: text('Embeddings', 'הטמעות', 'التضمينات'),
+                description: text(
+                    'Turning tokens into dense vectors and navigating semantic space.',
+                    'הפיכת טוקנים לווקטורים צפופים ומעבר במרחב הסמנטי.'
+                ),
+                sections: [
+                    {
+                        slug: 'one-hot',
+                        title: text(
+                            'One-Hot: The First Days',
+                            'One-Hot: הימים הראשונים',
+                            'One-Hot: الأيام الأولى'
+                        ),
+                    },
+                    { slug: 'word2vec', title: text('Word2Vec', 'Word2Vec') },
+                    {
+                        slug: 'cosine-similarity',
+                        title: text(
+                            'Cosine Similarity & Distance',
+                            'דמיון קוסינוס ומרחק',
+                            'تشابه جيب التمام والمسافة'
+                        ),
+                    },
+                    {
+                        slug: 'contextual-embeddings',
+                        title: text(
+                            'Contextual Embeddings',
+                            'הטמעות הקשריות',
+                            'التضمينات السياقية'
+                        ),
+                    },
+                    {
+                        slug: 'positional-encodings',
+                        title: text(
+                            'Positional Encodings',
+                            'קידודי מיקום',
+                            'الترميزات الموضعية'
+                        ),
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        title: text('Inside the model', 'בתוך המודל', 'داخل النموذج'),
+        chapters: [
+            {
+                id: 'attention',
+                emoji: '👁️',
+                title: text('Attention', 'מנגנון קשב', 'الانتباه'),
+                description: text(
+                    'Self-attention, multi-head attention, and scaled dot-product attention.',
+                    'קשב עצמי, קשב רב-ראשי ומכפלה סקלרית מנורמלת.'
+                ),
+                sections: [
+                    {
+                        slug: 'self-attention',
+                        title: text(
+                            'Self-Attention',
+                            'קשב עצמי (Self-Attention)',
+                            'الانتباه الذاتي'
+                        ),
+                    },
+                    {
+                        slug: 'multi-head',
+                        title: text(
+                            'Multi-Head Attention',
+                            'קשב רב-ראשי',
+                            'الانتباه متعدد الرؤوس'
+                        ),
+                    },
+                    {
+                        slug: 'kv-cache',
+                        title: text('KV-Cache', 'KV-Cache', 'ذاكرة KV-Cache'),
+                    },
+                ],
+            },
+            {
+                id: 'transformer',
+                emoji: '🏗️',
+                title: text('Transformer', 'טרנספורמר', 'المحول'),
+                description: text(
+                    'Encoder/decoder blocks, residual connections, and layer normalisation.',
+                    'בלוקי קודר/מפענח, חיבורים שיוריים ונרמול שכבות.'
+                ),
+                sections: [
+                    {
+                        slug: 'encoder',
+                        title: text(
+                            'Encoder Stack',
+                            'מחסנית Encoder',
+                            'مكدس Encoder'
+                        ),
+                    },
+                    {
+                        slug: 'decoder',
+                        title: text(
+                            'Decoder Stack',
+                            'מחסנית Decoder',
+                            'مكدس Decoder'
+                        ),
+                    },
+                    {
+                        slug: 'feed-forward',
+                        title: text(
+                            'Feed-Forward Network',
+                            'רשת Feed-Forward',
+                            'شبكة Feed-Forward'
+                        ),
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        title: text(
+            'Making and using models',
+            'בונים מודלים ומשתמשים בהם',
+            'بناء النماذج واستخدامها'
+        ),
+        chapters: [
+            {
+                id: 'training',
+                emoji: '🎯',
+                title: text('Training', 'אימון', 'التدريب'),
+                description: text(
+                    'Pre-training objectives like next-token prediction and masked language modelling.',
+                    'יעדי אימון מקדים כגון חיזוי הטוקן הבא ומידול שפה ממוסך.'
+                ),
+                sections: [
+                    {
+                        slug: 'next-token',
+                        title: text(
+                            'Causal Language Modelling',
+                            'מודל שפה סיבתי',
+                            'نمذجة اللغة السببية'
+                        ),
+                    },
+                    {
+                        slug: 'masked-lm',
+                        title: text(
+                            'Masked Language Modelling',
+                            'מודל שפה ממוסך',
+                            'نمذجة اللغة المقنّعة'
+                        ),
+                    },
+                    {
+                        slug: 'loss',
+                        title: text(
+                            'Cross-Entropy Loss & Perplexity',
+                            'אובדן Cross-Entropy ו-Perplexity',
+                            'خسارة Cross-Entropy وPerplexity'
+                        ),
+                    },
+                ],
+            },
+            {
+                id: 'scaling',
+                emoji: '📈',
+                title: text('Scaling Laws', 'חוקי קנה מידה', 'قوانين القياس'),
+                description: text(
+                    'Chinchilla and compute-optimal training: what happens when you scale up.',
+                    'Chinchilla ואימון אופטימלי מבחינת חישוב: מה קורה כשמגדילים.'
+                ),
+                sections: [
+                    {
+                        slug: 'chinchilla',
+                        title: text(
+                            'Chinchilla Scaling',
+                            'חוקי Chinchilla',
+                            'تحجيم Chinchilla'
+                        ),
+                    },
+                    {
+                        slug: 'emergent-abilities',
+                        title: text(
+                            'Emergent Abilities',
+                            'יכולות מתהוות',
+                            'القدرات الناشئة'
+                        ),
+                    },
+                ],
+            },
+            {
+                id: 'finetuning',
+                emoji: '🎛️',
+                title: text('Fine-Tuning', 'כיוונון עדין', 'الضبط الدقيق'),
+                description: text(
+                    'Supervised fine-tuning, reward models, and proximal policy optimisation.',
+                    'כיוונון עדין מונחה, מודלי תגמול ו-PPO.'
+                ),
+                sections: [
+                    {
+                        slug: 'sft',
+                        title: text(
+                            'Supervised Fine-Tuning',
+                            'כיוונון מונחה (SFT)',
+                            'الضبط الدقيق المُشرف'
+                        ),
+                    },
+                    {
+                        slug: 'rlhf',
+                        title: text('RLHF & PPO', 'RLHF ו-PPO', 'RLHF وPPO'),
+                    },
+                    {
+                        slug: 'lora',
+                        title: text(
+                            'LoRA: Low-Rank Adaptation',
+                            'LoRA: התאמה בדרגה נמוכה',
+                            'LoRA: التكييف منخفض الرتبة'
+                        ),
+                    },
+                ],
+            },
+            {
+                id: 'inference',
+                emoji: '⚡',
+                title: text('Inference', 'הסקה', 'الاستدلال'),
+                description: text(
+                    'Temperature, top-k, top-p, and greedy decoding strategies.',
+                    'טמפרטורה, top-k, top-p ואסטרטגיות פענוח חמדני.'
+                ),
+                sections: [
+                    {
+                        slug: 'temperature',
+                        title: text('Temperature', 'טמפרטורה', 'الحرارة'),
+                    },
+                    {
+                        slug: 'top-k-top-p',
+                        title: text(
+                            'Top-k & Top-p Sampling',
+                            'דגימת Top-k ו-Top-p',
+                            'أخذ العينات Top-k وTop-p'
+                        ),
+                    },
+                    {
+                        slug: 'beam-search',
+                        title: text('Beam Search', 'Beam Search', 'بحث الحزمة'),
+                    },
+                ],
+            },
+        ],
+    },
+];
+
+export const CHAPTERS: Chapter[] = PARTS.flatMap((part) => part.chapters);
+
+export interface BookPageInfo {
+    path: string;
+    title: Localized;
+    chapter: Chapter;
+    /** Undefined for a chapter's opening page. */
+    section?: Section;
+}
+
+/** Every page of the book in reading order. */
+export const PAGES: BookPageInfo[] = CHAPTERS.flatMap((chapter) => [
+    { path: `/${chapter.id}`, title: chapter.title, chapter },
+    ...chapter.sections.map((section) => ({
+        path: `/${chapter.id}/${section.slug}`,
+        title: section.title,
+        chapter,
+        section,
+    })),
+]);
+
+export const findPageIndex = (pathname: string) =>
+    PAGES.findIndex((page) => page.path === pathname.replace(/(.)\/$/, '$1'));
