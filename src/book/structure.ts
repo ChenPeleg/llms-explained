@@ -198,7 +198,15 @@ export const PARTS: Part[] = [
                             'One-Hot: الأيام الأولى'
                         ),
                     },
+                    {
+                        slug: 'embedding-table',
+                        title: text('The Embedding Table', 'טבלת ההטמעה'),
+                    },
                     { slug: 'word2vec', title: text('Word2Vec', 'Word2Vec') },
+                    {
+                        slug: 'analogies',
+                        title: text('Word Arithmetic', 'חשבון של מילים'),
+                    },
                     {
                         slug: 'cosine-similarity',
                         title: text(
@@ -206,6 +214,10 @@ export const PARTS: Part[] = [
                             'דמיון קוסינוס ומרחק',
                             'تشابه جيب التمام والمسافة'
                         ),
+                    },
+                    {
+                        slug: 'bias',
+                        title: text('Bias in Vectors', 'הטיות בווקטורים'),
                     },
                     {
                         slug: 'contextual-embeddings',
@@ -216,11 +228,22 @@ export const PARTS: Part[] = [
                         ),
                     },
                     {
+                        slug: 'sentence-embeddings',
+                        title: text('Sentence Embeddings', 'הטמעות משפטים'),
+                    },
+                    {
                         slug: 'positional-encodings',
                         title: text(
                             'Positional Encodings',
                             'קידודי מיקום',
                             'الترميزات الموضعية'
+                        ),
+                    },
+                    {
+                        slug: 'rope',
+                        title: text(
+                            'RoPE: Rotating Positions',
+                            'RoPE: מיקום כסיבוב'
                         ),
                     },
                 ],

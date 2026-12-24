@@ -162,3 +162,27 @@ export const Stat = ({ label, value }: { label: string; value: string }) => (
         </p>
     </div>
 );
+
+interface SelectProps {
+    label: string;
+    value: string;
+    options: string[];
+    onChange: (value: string) => void;
+}
+
+/** Drop-down for long lists of English words. */
+export const Select = ({ label, value, options, onChange }: SelectProps) => (
+    <label className="block text-sm font-medium">
+        <span className="mb-1 block">{label}</span>
+        <select
+            dir="ltr"
+            className="w-full rounded-lg border border-gray-300 bg-white p-2 dark:border-gray-600 dark:bg-gray-900"
+            value={value}
+            onChange={(event) => onChange(event.target.value)}
+        >
+            {options.map((option) => (
+                <option key={option}>{option}</option>
+            ))}
+        </select>
+    </label>
+);
