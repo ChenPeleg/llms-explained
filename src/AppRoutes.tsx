@@ -5,7 +5,6 @@ import TrainingPage from './pages/TrainingPage';
 import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
 import FineTuningPage from './pages/FineTuningPage';
-import PreTransformerTechniquesPage from './pages/PreTransformerTechniquesPage';
 import NextTokenPage from './pages/training/NextTokenPage';
 import MaskedLMPage from './pages/training/MaskedLMPage';
 import LossPage from './pages/training/LossPage';
@@ -53,10 +52,6 @@ export function AppRoutes() {
                     <Route path="rlhf" element={<RLHFPage />} />
                     <Route path="lora" element={<LoRAPage />} />
                 </Route>
-                <Route
-                    path="pre-transformer-techniques"
-                    element={<PreTransformerTechniquesPage />}
-                />
                 <Route path="*" element={<BookPage />} />
             </Route>
         </Routes>

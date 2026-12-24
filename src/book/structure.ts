@@ -115,7 +115,36 @@ export const PARTS: Part[] = [
                     'N-gram, RNN, LSTM ו-seq2seq שעיצבו את הדרך למהפכת הטרנספורמר.',
                     'نماذج n-gram وRNN وLSTM وseq2seq التي مهّدت لفهم القفزة التي أحدثها المحوّل.'
                 ),
-                sections: [],
+                sections: [
+                    {
+                        slug: 'n-grams',
+                        title: text('N-gram Models', 'מודלי N-gram'),
+                    },
+                    {
+                        slug: 'tf-idf',
+                        title: text(
+                            'Bag of Words and TF-IDF',
+                            'שק מילים ו-TF-IDF'
+                        ),
+                    },
+                    {
+                        slug: 'naive-bayes',
+                        title: text('Naive Bayes', 'Naive Bayes'),
+                    },
+                    { slug: 'cnn', title: text('CNNs for Text', 'CNN לטקסט') },
+                    {
+                        slug: 'rnn',
+                        title: text('Recurrent Networks', 'רשתות נשנות (RNN)'),
+                    },
+                    { slug: 'lstm', title: text('LSTM and GRU', 'LSTM ו-GRU') },
+                    {
+                        slug: 'seq2seq',
+                        title: text(
+                            'Seq2seq and the Bottleneck',
+                            'Seq2seq וצוואר הבקבוק'
+                        ),
+                    },
+                ],
             },
         ],
     },
