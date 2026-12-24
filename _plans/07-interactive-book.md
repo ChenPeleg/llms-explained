@@ -26,7 +26,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Deepen Fine-Tuning
 - [x] New chapter: Math foundations
 - [x] New chapter: Data and pre-training
-- [ ] New chapter: Modern architectures
+- [x] New chapter: Modern architectures
 - [ ] New chapter: Serving and quantization
 - [ ] New chapter: Evaluation
 - [ ] New chapter: Alignment and safety

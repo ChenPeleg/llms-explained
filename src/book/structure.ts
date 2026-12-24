@@ -440,6 +440,36 @@ export const PARTS: Part[] = [
                     },
                 ],
             },
+            {
+                id: 'architectures',
+                emoji: '🧬',
+                title: text('Modern Architectures', 'ארכיטקטורות מודרניות'),
+                description: text(
+                    'What has changed since 2017: experts, long context, state space models and diffusion.',
+                    'מה השתנה מאז 2017: מומחים, הקשר ארוך, מודלי מרחב מצב ודיפוזיה.'
+                ),
+                sections: [
+                    {
+                        slug: 'mixture-of-experts',
+                        title: text('Mixture of Experts', 'תערובת מומחים'),
+                    },
+                    {
+                        slug: 'long-context',
+                        title: text('Long Context', 'הקשר ארוך'),
+                    },
+                    {
+                        slug: 'state-space-models',
+                        title: text('State Space Models', 'מודלי מרחב מצב'),
+                    },
+                    {
+                        slug: 'diffusion',
+                        title: text(
+                            'Diffusion Models for Text',
+                            'מודלי דיפוזיה לטקסט'
+                        ),
+                    },
+                ],
+            },
         ],
     },
     {
