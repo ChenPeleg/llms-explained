@@ -450,6 +450,28 @@ export const PARTS: Part[] = [
         ),
         chapters: [
             {
+                id: 'data',
+                emoji: '📚',
+                title: text('Training Data', 'נתוני אימון'),
+                description: text(
+                    'Where the text comes from, and how it is cleaned, deduplicated, mixed and packed.',
+                    'מאיפה מגיע הטקסט, ואיך מנקים אותו, מסירים כפילויות, מערבבים ואורזים.'
+                ),
+                sections: [
+                    { slug: 'sources', title: text('Sources', 'מקורות') },
+                    { slug: 'filtering', title: text('Filtering', 'סינון') },
+                    {
+                        slug: 'deduplication',
+                        title: text('Removing Duplicates', 'הסרת כפילויות'),
+                    },
+                    { slug: 'mixing', title: text('The Mixture', 'התערובת') },
+                    {
+                        slug: 'packing',
+                        title: text('Packing and Shuffling', 'אריזה וערבוב'),
+                    },
+                ],
+            },
+            {
                 id: 'training',
                 emoji: '🎯',
                 title: text('Training', 'אימון', 'التدريب'),
