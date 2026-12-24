@@ -759,6 +759,42 @@ export const PARTS: Part[] = [
                     },
                 ],
             },
+            {
+                id: 'evaluation',
+                emoji: '📏',
+                title: text('Evaluation', 'הערכה'),
+                description: text(
+                    'How to tell whether a model is good, and why that is harder than it sounds.',
+                    'איך יודעים אם מודל טוב, ולמה זה קשה יותר ממה שזה נשמע.'
+                ),
+                sections: [
+                    {
+                        slug: 'perplexity',
+                        title: text('Perplexity', 'מדד ה-Perplexity'),
+                    },
+                    { slug: 'benchmarks', title: text('Benchmarks', 'מבחנים') },
+                    {
+                        slug: 'chance',
+                        title: text('Luck and Error Bars', 'מזל וטווחי שגיאה'),
+                    },
+                    {
+                        slug: 'contamination',
+                        title: text('Contamination', 'זיהום'),
+                    },
+                    {
+                        slug: 'arena',
+                        title: text('Duels and Rankings', 'דו-קרבות ודירוגים'),
+                    },
+                    {
+                        slug: 'judges',
+                        title: text('Models as Judges', 'מודלים כשופטים'),
+                    },
+                    {
+                        slug: 'your-own-test',
+                        title: text('Build Your Own Test', 'לבנות מבחן משלכם'),
+                    },
+                ],
+            },
         ],
     },
 ];
