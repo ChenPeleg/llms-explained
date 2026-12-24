@@ -24,7 +24,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Deepen Inference
 - [x] Deepen Scaling Laws
 - [x] Deepen Fine-Tuning
-- [ ] New chapter: Math foundations
+- [x] New chapter: Math foundations
 - [ ] New chapter: Data and pre-training
 - [ ] New chapter: Modern architectures
 - [ ] New chapter: Serving and quantization
