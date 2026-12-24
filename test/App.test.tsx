@@ -19,19 +19,16 @@ function renderApp(route: string = '/') {
     );
 }
 
-function expectPageHeading(text: string) {
-    const headings = screen.getAllByRole('heading', { level: 1 });
-    expect(headings.some((h) => h.textContent === text)).toBe(true);
-}
-
 describe('App', () => {
     it('renders the home page at "/"', () => {
         renderApp('/');
         expect(screen.getAllByText('LLMs מוסבר').length).toBeGreaterThan(0);
     });
 
-    it('renders the sft sub-page at "/finetuning/sft"', () => {
+    it('renders a book page at "/finetuning/sft"', async () => {
         renderApp('/finetuning/sft');
-        expectPageHeading('כוונון מונחה');
+        expect(
+            await screen.findByRole('heading', { level: 1 })
+        ).toHaveTextContent('כוונון מונחה');
     });
 });
