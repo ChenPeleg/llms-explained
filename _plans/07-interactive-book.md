@@ -29,7 +29,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Modern architectures
 - [x] New chapter: Serving and quantization
 - [x] New chapter: Evaluation
-- [ ] New chapter: Alignment and safety
+- [x] New chapter: Alignment and safety
 - [ ] New chapter: Retrieval, tools and agents
 - [ ] New chapter: Reasoning models
 - [ ] New chapter: Multimodal models
