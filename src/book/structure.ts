@@ -795,6 +795,48 @@ export const PARTS: Part[] = [
                     },
                 ],
             },
+            {
+                id: 'safety',
+                emoji: '🛡️',
+                title: text('Alignment and Safety', 'יישור ובטיחות'),
+                description: text(
+                    'How models learn to do what we mean, and what happens when they do not.',
+                    'איך מודלים לומדים לעשות את מה שאנחנו מתכוונים אליו, ומה קורה כשלא.'
+                ),
+                sections: [
+                    {
+                        slug: 'hallucinations',
+                        title: text('Hallucinations', 'הזיות'),
+                    },
+                    {
+                        slug: 'refusals',
+                        title: text(
+                            'Refusing at the Right Time',
+                            'לסרב בזמן הנכון'
+                        ),
+                    },
+                    { slug: 'sycophancy', title: text('Sycophancy', 'חנופה') },
+                    {
+                        slug: 'red-teaming',
+                        title: text('Red Teaming', 'צוות אדום'),
+                    },
+                    {
+                        slug: 'prompt-injection',
+                        title: text('Prompt Injection', 'הזרקת פרומפט'),
+                    },
+                    {
+                        slug: 'privacy',
+                        title: text('Memory and Privacy', 'זיכרון ופרטיות'),
+                    },
+                    {
+                        slug: 'oversight',
+                        title: text(
+                            'Supervising the Stronger',
+                            'לפקח על החזק יותר'
+                        ),
+                    },
+                ],
+            },
         ],
     },
 ];
