@@ -1,17 +1,12 @@
 import { lazy } from 'react';
 import { Routes, Route } from 'react-router';
 import HomePage from './pages/HomePage';
-import TokenizationPage from './pages/TokenizationPage';
 import EmbeddingsPage from './pages/EmbeddingsPage';
 import TrainingPage from './pages/TrainingPage';
 import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
 import FineTuningPage from './pages/FineTuningPage';
 import PreTransformerTechniquesPage from './pages/PreTransformerTechniquesPage';
-import SubwordAlgorithmsPage from './pages/tokenization/SubwordAlgorithmsPage';
-import RealModelTokenizersPage from './pages/tokenization/RealModelTokenizersPage';
-import MultilingualEdgeCasesPage from './pages/tokenization/MultilingualEdgeCasesPage';
-import PromptEngineeringImplicationsPage from './pages/tokenization/PromptEngineeringImplicationsPage';
 import OneHotPage from './pages/embeddings/OneHotPage';
 import Word2VecPage from './pages/embeddings/Word2VecPage';
 import PositionalEncodingsPage from './pages/embeddings/PositionalEncodingsPage';
@@ -38,25 +33,6 @@ export function AppRoutes() {
         <Routes>
             <Route element={<MainLayout />}>
                 <Route path="/" element={<HomePage />} />
-                <Route path="/tokenization">
-                    <Route index element={<TokenizationPage />} />
-                    <Route
-                        path="subword-algorithms"
-                        element={<SubwordAlgorithmsPage />}
-                    />
-                    <Route
-                        path="model-tokenizers"
-                        element={<RealModelTokenizersPage />}
-                    />
-                    <Route
-                        path="multilingual-edge-cases"
-                        element={<MultilingualEdgeCasesPage />}
-                    />
-                    <Route
-                        path="prompt-engineering-implications"
-                        element={<PromptEngineeringImplicationsPage />}
-                    />
-                </Route>
                 <Route path="/embeddings">
                     <Route index element={<EmbeddingsPage />} />
                     <Route path="one-hot" element={<OneHotPage />} />

@@ -31,3 +31,19 @@ svg text {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* Inline code as a chip, instead of the typography plugin's backticks. */
+.prose :where(code):not(:where(pre *, .not-prose *)) {
+    direction: ltr;
+    unicode-bidi: isolate;
+    white-space: pre-wrap;
+    border-radius: 0.25rem;
+    background: rgb(148 163 184 / 0.2);
+    padding: 0.1em 0.35em;
+    font-weight: 500;
+}
+
+.prose :where(code):not(:where(pre *, .not-prose *))::before,
+.prose :where(code):not(:where(pre *, .not-prose *))::after {
+    content: none;
+}
