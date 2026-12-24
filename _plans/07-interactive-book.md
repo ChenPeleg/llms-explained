@@ -16,7 +16,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Book foundation: table of contents, progress, previous/next, Markdown pages, quizzes
 - [x] New chapter: History of neural networks, NLP and LLMs
 - [x] Deepen Attention
-- [ ] Deepen Transformer
+- [x] Deepen Transformer
 - [ ] Deepen Tokenization
 - [ ] Deepen Embeddings
 - [ ] Deepen Pre-Transformer Techniques

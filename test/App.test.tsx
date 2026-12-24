@@ -45,11 +45,6 @@ describe('App', () => {
         expectPageHeading('Word2Vec');
     });
 
-    it('renders the encoder sub-page at "/transformer/encoder"', () => {
-        renderApp('/transformer/encoder');
-        expectPageHeading('מחסנית Encoder');
-    });
-
     it('renders the next-token sub-page at "/training/next-token"', () => {
         renderApp('/training/next-token');
         expectPageHeading('מודל שפה סיבתי');

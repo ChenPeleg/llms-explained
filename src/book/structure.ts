@@ -286,20 +286,12 @@ export const PARTS: Part[] = [
                 ),
                 sections: [
                     {
-                        slug: 'encoder',
-                        title: text(
-                            'Encoder Stack',
-                            'מחסנית Encoder',
-                            'مكدس Encoder'
-                        ),
+                        slug: 'residual-stream',
+                        title: text('The Residual Stream', 'הזרם השיורי'),
                     },
                     {
-                        slug: 'decoder',
-                        title: text(
-                            'Decoder Stack',
-                            'מחסנית Decoder',
-                            'مكدس Decoder'
-                        ),
+                        slug: 'normalization',
+                        title: text('Layer Normalisation', 'נרמול שכבה'),
                     },
                     {
                         slug: 'feed-forward',
@@ -308,6 +300,41 @@ export const PARTS: Part[] = [
                             'רשת Feed-Forward',
                             'شبكة Feed-Forward'
                         ),
+                    },
+                    {
+                        slug: 'output-layer',
+                        title: text(
+                            'From Vectors to Words',
+                            'מווקטורים למילים'
+                        ),
+                    },
+                    {
+                        slug: 'forward-pass',
+                        title: text('A Full Forward Pass', 'מעבר קדימה מלא'),
+                    },
+                    {
+                        slug: 'counting-parameters',
+                        title: text('Counting Parameters', 'ספירת פרמטרים'),
+                    },
+                    {
+                        slug: 'encoder',
+                        title: text(
+                            'Encoder',
+                            'מקודד (Encoder)',
+                            'مكدس Encoder'
+                        ),
+                    },
+                    {
+                        slug: 'decoder',
+                        title: text(
+                            'Decoder',
+                            'מפענח (Decoder)',
+                            'مكدس Decoder'
+                        ),
+                    },
+                    {
+                        slug: 'variants',
+                        title: text('Choosing a Variant', 'בחירת גרסה'),
                     },
                 ],
             },

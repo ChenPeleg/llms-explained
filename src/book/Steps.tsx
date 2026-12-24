@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react';
+import InlineText from './InlineText';
 import { useLocalized } from './localized';
 
 interface StepsProps {
@@ -20,7 +21,7 @@ const Steps = ({ steps }: StepsProps) => {
                         key={index}
                         type="button"
                         onClick={() => setCurrent(index)}
-                        aria-label={`${index + 1}. ${step.title}`}
+                        aria-label={`${index + 1}. ${step.title.replaceAll('$', '')}`}
                         aria-current={index === current ? 'step' : undefined}
                         className={`h-2 flex-1 rounded-full ${index <= current ? 'bg-blue-500' : 'bg-gray-200 dark:bg-gray-600'}`}
                     />
@@ -28,7 +29,7 @@ const Steps = ({ steps }: StepsProps) => {
             </div>
             <div aria-live="polite">
                 <p className="mt-0 font-semibold">
-                    {current + 1}. {steps[current].title}
+                    {current + 1}. <InlineText text={steps[current].title} />
                 </p>
                 {steps[current].content}
             </div>
