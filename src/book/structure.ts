@@ -438,10 +438,40 @@ export const PARTS: Part[] = [
                     },
                     {
                         slug: 'loss',
+                        title: text('Loss and Perplexity', 'הפסד ו-Perplexity'),
+                    },
+                    {
+                        slug: 'gradient-descent',
+                        title: text('Gradient Descent', 'ירידת גרדיאנט'),
+                    },
+                    {
+                        slug: 'backpropagation',
+                        title: text('Backpropagation', 'Backpropagation'),
+                    },
+                    {
+                        slug: 'optimizers',
+                        title: text('Optimizers: Adam', 'אופטימייזרים: Adam'),
+                    },
+                    {
+                        slug: 'learning-rate',
                         title: text(
-                            'Cross-Entropy Loss & Perplexity',
-                            'אובדן Cross-Entropy ו-Perplexity',
-                            'خسارة Cross-Entropy وPerplexity'
+                            'Learning Rate Schedules',
+                            'לוח זמנים לקצב הלמידה'
+                        ),
+                    },
+                    {
+                        slug: 'overfitting',
+                        title: text('Overfitting', 'התאמת יתר'),
+                    },
+                    {
+                        slug: 'precision-and-stability',
+                        title: text('Precision and Stability', 'דיוק ויציבות'),
+                    },
+                    {
+                        slug: 'distributed-training',
+                        title: text(
+                            'Training on Many GPUs',
+                            'אימון על הרבה GPU'
                         ),
                     },
                 ],
