@@ -156,8 +156,8 @@ export const Bar = ({ label, fraction, value, muted }: BarProps) => (
 export const Stat = ({ label, value }: { label: string; value: string }) => (
     <div className="rounded-lg bg-gray-50 p-3 dark:bg-gray-900/40">
         <p className="text-xs text-gray-600 dark:text-gray-400">{label}</p>
-        <p dir="ltr" className="text-start font-mono text-lg font-semibold">
-            {value}
+        <p className="font-mono text-lg font-semibold">
+            <span dir="ltr">{value}</span>
         </p>
     </div>
 );
