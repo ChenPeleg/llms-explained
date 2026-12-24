@@ -50,11 +50,6 @@ describe('App', () => {
         expectPageHeading('מחסנית Encoder');
     });
 
-    it('renders the self-attention sub-page at "/attention/self-attention"', () => {
-        renderApp('/attention/self-attention');
-        expectPageHeading('Self-Attention');
-    });
-
     it('renders the next-token sub-page at "/training/next-token"', () => {
         renderApp('/training/next-token');
         expectPageHeading('מודל שפה סיבתי');

@@ -236,6 +236,21 @@ export const PARTS: Part[] = [
                         ),
                     },
                     {
+                        slug: 'by-hand',
+                        title: text('Attention by Hand', 'קשב ביד'),
+                    },
+                    {
+                        slug: 'scaling',
+                        title: text(
+                            'Why Divide by √d',
+                            'למה מחלקים ב-\u200e√d'
+                        ),
+                    },
+                    {
+                        slug: 'causal-mask',
+                        title: text('Causal Masking', 'מיסוך סיבתי'),
+                    },
+                    {
                         slug: 'multi-head',
                         title: text(
                             'Multi-Head Attention',
@@ -244,8 +259,20 @@ export const PARTS: Part[] = [
                         ),
                     },
                     {
+                        slug: 'what-heads-learn',
+                        title: text('What Heads Learn', 'מה לומדים הראשים'),
+                    },
+                    {
+                        slug: 'cross-attention',
+                        title: text('Cross-Attention', 'קשב צולב'),
+                    },
+                    {
                         slug: 'kv-cache',
                         title: text('KV-Cache', 'KV-Cache', 'ذاكرة KV-Cache'),
+                    },
+                    {
+                        slug: 'efficient-attention',
+                        title: text('Efficient Attention', 'קשב יעיל'),
                     },
                 ],
             },

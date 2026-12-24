@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react';
+import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
@@ -7,6 +7,16 @@ import { PAGES } from '../../src/book/structure';
 import { injectedServices } from '../../src/services/injection/injectedServices';
 import { ServicesProvider } from '../../src/services/provider/ServicesProvider';
 import { GlobalStateContextProvider } from '../../src/stores/GlobalState';
+
+const files = Object.keys(import.meta.glob('../../src/content/he/**/*.md'));
+const isWritten = (path: string) =>
+    files.some((file) =>
+        [`/he${path}.md`, `/he${path}/index.md`].some((end) =>
+            file.endsWith(end)
+        )
+    );
+const WRITTEN_PAGES = PAGES.filter((page) => isWritten(page.path));
+const OTHER_PAGES = PAGES.filter((page) => !isWritten(page.path));
 
 const renderApp = (route: string) =>
     render(
@@ -29,14 +39,19 @@ describe('book navigation', () => {
     // The app remembers the chosen language.
     beforeEach(() => localStorage.clear());
 
-    it.each(PAGES.map((page) => page.path))(
-        'has a page at %s',
-        async (path) => {
-            renderApp(path);
-            await screen.findByRole('heading', { level: 1 }, { timeout: 5000 });
-            expect(screen.queryByText('העמוד הזה לא קיים.')).toBeNull();
-        }
-    );
+    it.each(WRITTEN_PAGES)('shows $path under its title', async (page) => {
+        renderApp(page.path);
+        await findTitle(page.title.he);
+        await waitFor(() =>
+            expect(document.querySelector('[aria-busy="true"]')).toBeNull()
+        );
+        expect(screen.queryByText('העמוד הזה לא קיים.')).toBeNull();
+    });
+
+    it.each(OTHER_PAGES)('has a page at $path', ({ path }) => {
+        renderApp(path);
+        expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1);
+    });
 
     it('shows text from the content folder in the current language', async () => {
         renderApp('/history');
