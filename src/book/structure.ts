@@ -724,6 +724,41 @@ export const PARTS: Part[] = [
                     },
                 ],
             },
+            {
+                id: 'serving',
+                emoji: '🚀',
+                title: text('Serving and Quantization', 'הגשה וקוונטיזציה'),
+                description: text(
+                    'How a finished model becomes a fast and affordable service, or runs on your laptop.',
+                    'איך מודל גמור הופך לשירות מהיר וזול, או רץ על המחשב הנייד שלכם.'
+                ),
+                sections: [
+                    {
+                        slug: 'quantization',
+                        title: text('Quantization', 'קוונטיזציה'),
+                    },
+                    {
+                        slug: 'quantization-methods',
+                        title: text('Quantizing Well', 'קוונטיזציה טובה'),
+                    },
+                    {
+                        slug: 'batching',
+                        title: text('Continuous Batching', 'אצווה רציפה'),
+                    },
+                    {
+                        slug: 'paged-memory',
+                        title: text('Paged Memory', 'זיכרון בדפים'),
+                    },
+                    {
+                        slug: 'distillation',
+                        title: text('Distillation', 'זיקוק'),
+                    },
+                    {
+                        slug: 'run-it-yourself',
+                        title: text('Run It Yourself', 'להריץ בבית'),
+                    },
+                ],
+            },
         ],
     },
 ];
