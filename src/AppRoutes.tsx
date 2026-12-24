@@ -1,12 +1,8 @@
 import { lazy } from 'react';
 import { Routes, Route } from 'react-router';
 import HomePage from './pages/HomePage';
-import InferencePage from './pages/InferencePage';
 import ScalingLawsPage from './pages/ScalingLawsPage';
 import FineTuningPage from './pages/FineTuningPage';
-import TemperaturePage from './pages/inference/TemperaturePage';
-import TopKPPage from './pages/inference/TopKPPage';
-import BeamSearchPage from './pages/inference/BeamSearchPage';
 import ChinchillaPage from './pages/scaling/ChinchillaPage';
 import EmergentPage from './pages/scaling/EmergentPage';
 import SFTPage from './pages/finetuning/SFTPage';
@@ -22,12 +18,6 @@ export function AppRoutes() {
         <Routes>
             <Route element={<MainLayout />}>
                 <Route path="/" element={<HomePage />} />
-                <Route path="/inference">
-                    <Route index element={<InferencePage />} />
-                    <Route path="temperature" element={<TemperaturePage />} />
-                    <Route path="top-k-top-p" element={<TopKPPage />} />
-                    <Route path="beam-search" element={<BeamSearchPage />} />
-                </Route>
                 <Route path="/scaling">
                     <Route index element={<ScalingLawsPage />} />
                     <Route path="chinchilla" element={<ChinchillaPage />} />

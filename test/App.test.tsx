@@ -30,11 +30,6 @@ describe('App', () => {
         expect(screen.getAllByText('LLMs מוסבר').length).toBeGreaterThan(0);
     });
 
-    it('renders the temperature sub-page at "/inference/temperature"', () => {
-        renderApp('/inference/temperature');
-        expectPageHeading('סקיילינג טמפרטורה');
-    });
-
     it('renders the chinchilla sub-page at "/scaling/chinchilla"', () => {
         renderApp('/scaling/chinchilla');
         expectPageHeading('סקיילינג Chinchilla');

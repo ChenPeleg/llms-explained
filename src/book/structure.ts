@@ -544,6 +544,10 @@ export const PARTS: Part[] = [
                 ),
                 sections: [
                     {
+                        slug: 'greedy',
+                        title: text('Greedy Decoding', 'פענוח חמדני'),
+                    },
+                    {
                         slug: 'temperature',
                         title: text('Temperature', 'טמפרטורה', 'الحرارة'),
                     },
@@ -558,6 +562,26 @@ export const PARTS: Part[] = [
                     {
                         slug: 'beam-search',
                         title: text('Beam Search', 'Beam Search', 'بحث الحزمة'),
+                    },
+                    { slug: 'repetition', title: text('Repetition', 'חזרות') },
+                    {
+                        slug: 'stopping',
+                        title: text(
+                            'Stopping and Chat Templates',
+                            'עצירה ותבניות שיחה'
+                        ),
+                    },
+                    {
+                        slug: 'structured-output',
+                        title: text('Structured Output', 'פלט מובנה'),
+                    },
+                    {
+                        slug: 'latency',
+                        title: text('Where the Time Goes', 'לאן הולך הזמן'),
+                    },
+                    {
+                        slug: 'speculative-decoding',
+                        title: text('Speculative Decoding', 'פענוח ספקולטיבי'),
                     },
                 ],
             },
