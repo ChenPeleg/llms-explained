@@ -3,6 +3,11 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Chart labels are mostly numbers and pairs, which right-to-left would flip. */
+svg text {
+    direction: ltr;
+}
+
 @keyframes shrink {
     from {
         transform: scaleX(1);

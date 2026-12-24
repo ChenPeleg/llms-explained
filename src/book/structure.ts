@@ -44,7 +44,63 @@ export const PARTS: Part[] = [
                     'Neural networks, language processing, winters and breakthroughs: eighty years in one story.',
                     'רשתות נוירונים, עיבוד שפה, חורפים ופריצות דרך: שמונים שנה בסיפור אחד.'
                 ),
-                sections: [],
+                sections: [
+                    {
+                        slug: 'first-neurons',
+                        title: text('The First Neurons', 'הנוירונים הראשונים'),
+                    },
+                    {
+                        slug: 'winters-and-backprop',
+                        title: text(
+                            'Winters and Backpropagation',
+                            'חורפים והתפשטות לאחור'
+                        ),
+                    },
+                    {
+                        slug: 'deep-learning',
+                        title: text(
+                            'The Deep Learning Revolution',
+                            'מהפכת הלמידה העמוקה'
+                        ),
+                    },
+                    {
+                        slug: 'early-nlp',
+                        title: text(
+                            'Early Language Machines',
+                            'מכונות השפה הראשונות'
+                        ),
+                    },
+                    {
+                        slug: 'statistical-nlp',
+                        title: text('The Statistical Turn', 'המהפך הסטטיסטי'),
+                    },
+                    {
+                        slug: 'neural-nlp',
+                        title: text(
+                            'Neural Networks Learn Language',
+                            'רשתות נוירונים לומדות שפה'
+                        ),
+                    },
+                    {
+                        slug: 'transformer-era',
+                        title: text('The Transformer Era', 'עידן הטרנספורמר'),
+                    },
+                    {
+                        slug: 'chatgpt-era',
+                        title: text('ChatGPT and After', 'ChatGPT ומה שאחריו'),
+                    },
+                    {
+                        slug: 'hardware-and-data',
+                        title: text('Hardware and Data', 'חומרה ונתונים'),
+                    },
+                    {
+                        slug: 'lessons',
+                        title: text(
+                            'Lessons from Eighty Years',
+                            'לקחים משמונים שנה'
+                        ),
+                    },
+                ],
             },
             {
                 id: 'pre-transformer-techniques',
