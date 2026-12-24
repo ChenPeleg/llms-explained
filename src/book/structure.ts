@@ -539,13 +539,13 @@ export const PARTS: Part[] = [
                         slug: 'sft',
                         title: text(
                             'Supervised Fine-Tuning',
-                            'כיוונון מונחה (SFT)',
+                            'כוונון מונחה',
                             'الضبط الدقيق المُشرف'
                         ),
                     },
                     {
-                        slug: 'rlhf',
-                        title: text('RLHF & PPO', 'RLHF ו-PPO', 'RLHF وPPO'),
+                        slug: 'instruction-data',
+                        title: text('Good Training Data', 'נתוני אימון טובים'),
                     },
                     {
                         slug: 'lora',
@@ -553,6 +553,32 @@ export const PARTS: Part[] = [
                             'LoRA: Low-Rank Adaptation',
                             'LoRA: התאמה בדרגה נמוכה',
                             'LoRA: التكييف منخفض الرتبة'
+                        ),
+                    },
+                    {
+                        slug: 'reward-model',
+                        title: text('Reward Models', 'מודלי תגמול'),
+                    },
+                    {
+                        slug: 'rlhf',
+                        title: text('RLHF & PPO', 'RLHF ו-PPO', 'RLHF وPPO'),
+                    },
+                    {
+                        slug: 'dpo',
+                        title: text(
+                            'DPO: The Direct Route',
+                            'DPO: הדרך הישירה'
+                        ),
+                    },
+                    {
+                        slug: 'ai-feedback',
+                        title: text('Feedback from AI', 'משוב מבינה מלאכותית'),
+                    },
+                    {
+                        slug: 'when-to-fine-tune',
+                        title: text(
+                            'Should You Fine-Tune?',
+                            'האם כדאי לכוונן?'
                         ),
                     },
                 ],
