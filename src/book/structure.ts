@@ -136,12 +136,20 @@ export const PARTS: Part[] = [
                 ),
                 sections: [
                     {
+                        slug: 'bpe',
+                        title: text('Byte-Pair Encoding', 'Byte-Pair Encoding'),
+                    },
+                    {
                         slug: 'subword-algorithms',
                         title: text(
                             'Subword Algorithms',
                             'אלגוריתמי תת-מילים',
                             'خوارزميات الوحدات الفرعية'
                         ),
+                    },
+                    {
+                        slug: 'unicode-and-bytes',
+                        title: text('Characters and Bytes', 'תווים ובתים'),
                     },
                     {
                         slug: 'model-tokenizers',
@@ -160,10 +168,14 @@ export const PARTS: Part[] = [
                         ),
                     },
                     {
+                        slug: 'strange-failures',
+                        title: text('Strange Failures', 'כשלים מוזרים'),
+                    },
+                    {
                         slug: 'prompt-engineering-implications',
                         title: text(
-                            'Prompt Engineering Implications',
-                            'השלכות על כתיבת פרומפטים',
+                            'Prompts and Token Budgets',
+                            'פרומפטים ותקציב טוקנים',
                             'آثار هندسة المطالبات'
                         ),
                     },

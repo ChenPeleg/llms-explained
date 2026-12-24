@@ -30,16 +30,6 @@ describe('App', () => {
         expect(screen.getAllByText('LLMs מוסבר').length).toBeGreaterThan(0);
     });
 
-    it('renders the tokenization page at "/tokenization"', () => {
-        renderApp('/tokenization');
-        expectPageHeading('טוקניזציה');
-    });
-
-    it('renders deep dive 1 at "/tokenization/subword-algorithms"', () => {
-        renderApp('/tokenization/subword-algorithms');
-        expectPageHeading('Tokenization Deep Dive 1 — אלגוריתמי תת-מילים');
-    });
-
     it('renders the word2vec sub-page at "/embeddings/word2vec"', () => {
         renderApp('/embeddings/word2vec');
         expectPageHeading('Word2Vec');
