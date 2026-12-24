@@ -759,6 +759,44 @@ export const PARTS: Part[] = [
                 ],
             },
             {
+                id: 'reasoning',
+                emoji: '🧩',
+                title: text('Reasoning Models', 'מודלי חשיבה'),
+                description: text(
+                    'Models that think before they answer, how they learn it, and what it costs.',
+                    'מודלים שחושבים לפני שהם עונים, איך הם לומדים את זה, וכמה זה עולה.'
+                ),
+                sections: [
+                    {
+                        slug: 'chain-of-thought',
+                        title: text('Chain of Thought', 'שרשרת חשיבה'),
+                    },
+                    {
+                        slug: 'search',
+                        title: text(
+                            'Searching and Stepping Back',
+                            'לחפש ולחזור לאחור'
+                        ),
+                    },
+                    { slug: 'verifiers', title: text('Verifiers', 'מאמתים') },
+                    {
+                        slug: 'learning-to-reason',
+                        title: text('Learning to Think', 'ללמוד לחשוב'),
+                    },
+                    {
+                        slug: 'thinking-budget',
+                        title: text('How Long to Think', 'כמה זמן לחשוב'),
+                    },
+                    {
+                        slug: 'faithfulness',
+                        title: text(
+                            'Are the Thoughts Real?',
+                            'האם המחשבות אמיתיות?'
+                        ),
+                    },
+                ],
+            },
+            {
                 id: 'serving',
                 emoji: '🚀',
                 title: text('Serving and Quantization', 'הגשה וקוונטיזציה'),
