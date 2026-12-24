@@ -28,7 +28,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Data and pre-training
 - [x] New chapter: Modern architectures
 - [x] New chapter: Serving and quantization
-- [ ] New chapter: Evaluation
+- [x] New chapter: Evaluation
 - [ ] New chapter: Alignment and safety
 - [ ] New chapter: Retrieval, tools and agents
 - [ ] New chapter: Reasoning models
