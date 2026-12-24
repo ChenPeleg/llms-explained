@@ -22,7 +22,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] Deepen Pre-Transformer Techniques
 - [x] Deepen Training
 - [x] Deepen Inference
-- [ ] Deepen Scaling Laws
+- [x] Deepen Scaling Laws
 - [ ] Deepen Fine-Tuning
 - [ ] New chapter: Math foundations
 - [ ] New chapter: Data and pre-training

@@ -486,11 +486,26 @@ export const PARTS: Part[] = [
                 ),
                 sections: [
                     {
+                        slug: 'power-laws',
+                        title: text('Power Laws', 'חוקי חזקה'),
+                    },
+                    {
+                        slug: 'compute',
+                        title: text('Counting Compute', 'לספור חישוב'),
+                    },
+                    {
                         slug: 'chinchilla',
                         title: text(
-                            'Chinchilla Scaling',
-                            'חוקי Chinchilla',
+                            'Chinchilla: Size or Data?',
+                            'Chinchilla: גודל או נתונים?',
                             'تحجيم Chinchilla'
+                        ),
+                    },
+                    {
+                        slug: 'smaller-and-longer',
+                        title: text(
+                            'Smaller Models, Trained Longer',
+                            'מודלים קטנים, אימון ארוך'
                         ),
                     },
                     {
@@ -500,6 +515,14 @@ export const PARTS: Part[] = [
                             'יכולות מתהוות',
                             'القدرات الناشئة'
                         ),
+                    },
+                    {
+                        slug: 'running-out-of-data',
+                        title: text('Running Out of Data', 'כשהנתונים נגמרים'),
+                    },
+                    {
+                        slug: 'test-time',
+                        title: text('Thinking Longer', 'לחשוב זמן רב יותר'),
                     },
                 ],
             },

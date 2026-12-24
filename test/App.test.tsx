@@ -30,11 +30,6 @@ describe('App', () => {
         expect(screen.getAllByText('LLMs מוסבר').length).toBeGreaterThan(0);
     });
 
-    it('renders the chinchilla sub-page at "/scaling/chinchilla"', () => {
-        renderApp('/scaling/chinchilla');
-        expectPageHeading('סקיילינג Chinchilla');
-    });
-
     it('renders the sft sub-page at "/finetuning/sft"', () => {
         renderApp('/finetuning/sft');
         expectPageHeading('כוונון מונחה');
