@@ -976,6 +976,46 @@ export const PARTS: Part[] = [
             },
         ],
     },
+    {
+        title: text('Build it yourself', 'לבנות בעצמכם', 'ابنِ بنفسك'),
+        chapters: [
+            {
+                id: 'project',
+                emoji: '🛠️',
+                title: text('Project: a Tiny GPT', 'פרויקט: GPT זעיר'),
+                description: text(
+                    'Write a complete GPT in about 125 lines and train it on your own computer.',
+                    'כתבו GPT שלם בכ-125 שורות ואמנו אותו על המחשב שלכם.'
+                ),
+                sections: [
+                    {
+                        slug: 'data',
+                        title: text('From Text to Exercises', 'מטקסט לתרגילים'),
+                    },
+                    {
+                        slug: 'attention',
+                        title: text('Writing the Attention', 'לכתוב את הקשב'),
+                    },
+                    {
+                        slug: 'model',
+                        title: text('Assembling the Model', 'להרכיב את המודל'),
+                    },
+                    {
+                        slug: 'training',
+                        title: text('Training It', 'לאמן אותו'),
+                    },
+                    {
+                        slug: 'writing',
+                        title: text('Letting It Write', 'לתת לו לכתוב'),
+                    },
+                    {
+                        slug: 'experiments',
+                        title: text('Taking Parts Out', 'להוציא חלקים'),
+                    },
+                ],
+            },
+        ],
+    },
 ];
 
 export const CHAPTERS: Chapter[] = PARTS.flatMap((part) => part.chapters);

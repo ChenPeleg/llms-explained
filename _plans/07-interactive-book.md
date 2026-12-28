@@ -35,5 +35,5 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Multimodal models
 - [x] New chapter: Interpretability
 - [x] Glossary and search
-- [ ] Project: build a tiny GPT
+- [x] Project: build a tiny GPT
 - [ ] Further passes over the thinnest pages
