@@ -32,7 +32,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Alignment and safety
 - [x] New chapter: Retrieval, tools and agents
 - [x] New chapter: Reasoning models
-- [ ] New chapter: Multimodal models
+- [x] New chapter: Multimodal models
 - [ ] New chapter: Interpretability
 - [ ] Glossary and search
 - [ ] Project: build a tiny GPT
