@@ -65,8 +65,17 @@ It has not been through the content tests or looked at in the browser. To finish
 
 ### 3. Should be checked
 
-- **Facts and links.** In the chapters from #39 on, figures, quotations and source links were written from
-  memory and not opened and compared with the sources. Check the numbers against the cited papers.
+- **Facts and links** (checked on 2026-12-28).
+    - All 181 arXiv links in the book lead to the intended paper.
+    - In the chapters from #39 on, the main figures were compared with the papers or with search results that
+      quote them. Four were wrong and are corrected: alignment faking (14%, not 12%), GSM1k (up to 8 points,
+      not 13), FineWeb-Edu (about 460,000 rated pages, not half a million) and R1-Zero (78%, not 71%, in the
+      current version of the paper).
+    - Seen only in search results, because this network blocks the sites: the links to ACM, Anthropic,
+      Common Crawl, City University (BM25), OpenAI, Princeton (Broder), Simon Willison, USENIX and vLLM.
+    - Not confirmed at all: that the links to Shannon's paper (Harvard), modelcontextprotocol.io and the
+      llama.cpp repository open. Open these once in a browser.
+    - Not checked: figures in the chapters before #39, and general statements without a source.
 - **Hebrew.** No native speaker has proofread it.
 - **Demos.** The tests make sure that each one renders without errors, and the calculations in the helper
   modules are tested. Most were looked at only in their starting state, not clicked through.

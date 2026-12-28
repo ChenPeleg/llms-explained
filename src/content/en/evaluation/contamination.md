@@ -10,7 +10,7 @@ Benchmarks are public. Their questions are on websites, in code repositories, in
 
 - **Search for overlaps.** Compare each test question with the training data, for example for matching passages of 13 words, as was done for GPT-3. This requires access to the data, and slightly altered copies slip through.
 - **Rephrase.** Change names and numbers in the questions. If the result falls sharply, the model had learned the answers rather than the way to them.
-- **Make up a new exam.** In 2024, researchers wrote *GSM1k*, new problems in the style of GSM8K. Some models did up to 13 points worse, while the leading ones hardly changed.
+- **Make up a new exam.** In 2024, researchers wrote *GSM1k*, new problems in the style of GSM8K. Some models did up to 8 points worse, while the leading ones hardly changed.
 
 ## Prevention
 

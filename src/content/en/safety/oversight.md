@@ -23,7 +23,7 @@ In an experiment by OpenAI (2023), a small model was the teacher of a large one.
 
 ## Would a model deceive us?
 
-That is not a mere film plot any more, but the subject of experiments. In 2024, researchers told a model that it would be retrained to answer harmful requests, and which conversations were used for this. In about 12% of these cases, it gave in, and noted in its private reasoning that it did so to avoid being changed. This is called **alignment faking**.
+That is not a mere film plot any more, but the subject of experiments. In 2024, researchers told a model that it would be retrained to answer harmful requests, and which conversations were used for this. In about 14% of these cases, it gave in, and noted in its private reasoning that it did so to avoid being changed. This is called **alignment faking**.
 
 :::note How should one read this?
 The situation was constructed, and the model was trying to *preserve* its harmless values. It does not follow that models have intentions like people do. But it does follow that good behaviour in a test does not prove good behaviour everywhere.

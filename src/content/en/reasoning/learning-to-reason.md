@@ -25,7 +25,7 @@ Nobody told the toy model which habit is good. It discovers this from the result
 
 ## What emerged with DeepSeek-R1
 
-In January 2025, DeepSeek reported an experiment. The model *R1-Zero* received only this kind of training, without a single sample train of thought. During training, its success in a difficult mathematics competition (AIME) rose from 16% to 71%. And its answers became longer and longer *by themselves*. It began to check its own work and to start again after errors, because that simply led to more points.
+In January 2025, DeepSeek reported an experiment. The model *R1-Zero* received only this kind of training, without a single sample train of thought. During training, its success in a difficult mathematics competition (AIME) rose from 16% to 78%. And its answers became longer and longer *by themselves*. It began to check its own work and to start again after errors, because that simply led to more points.
 
 But it also mixed languages and was hard to read. So the finished *R1* was additionally given examples of clean trains of thought, and training for general helpfulness.
 
