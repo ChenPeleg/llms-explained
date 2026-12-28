@@ -37,6 +37,6 @@ A text becomes ten times longer. How does the number of attention comparisons gr
 
 ## Read the originals
 
-- Chen and colleagues (2023), [Extending Context Window via Positional Interpolation](https://arxiv.org/abs/2306.15595)
+- Chen and colleagues (2023), [Extending Context Window of Large Language Models via Positional Interpolation](https://arxiv.org/abs/2306.15595)
 - Peng and colleagues (2023), [YaRN](https://arxiv.org/abs/2309.00071)
 - Liu and colleagues (2023), [Lost in the Middle](https://arxiv.org/abs/2307.03172)

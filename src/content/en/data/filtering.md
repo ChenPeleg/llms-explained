@@ -17,7 +17,7 @@ Poems have short lines. Source code has many symbols. Recipes contain lists. And
 Rules cannot tell whether a text is *informative*. For this, one trains a small, fast classifier. Two approaches are common:
 
 - **Similar to good sources.** GPT-3's team trained a classifier to distinguish Wikipedia, books and similar texts from ordinary web pages. Pages resembling the former were kept.
-- **Rated by a language model.** For FineWeb-Edu, a large model rated the educational value of half a million pages from 0 to 5. A small classifier learned from these ratings and then sorted *billions* of pages.
+- **Rated by a language model.** For FineWeb-Edu, a large model rated the educational value of about 460,000 pages from 0 to 5. A small classifier learned from these ratings and then sorted *billions* of pages.
 
 ## Step three: privacy and safety
 
