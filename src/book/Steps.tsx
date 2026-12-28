@@ -6,6 +6,10 @@ interface StepsProps {
     steps: { title: string; content: ReactNode }[];
 }
 
+/** A title without Markdown, for screen readers. */
+const plainLabel = (title: string) =>
+    title.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*`$]/g, '');
+
 /** Walkthrough that reveals one step at a time. */
 const Steps = ({ steps }: StepsProps) => {
     const { l } = useLocalized();
@@ -21,7 +25,7 @@ const Steps = ({ steps }: StepsProps) => {
                         key={index}
                         type="button"
                         onClick={() => setCurrent(index)}
-                        aria-label={`${index + 1}. ${step.title.replaceAll('$', '')}`}
+                        aria-label={`${index + 1}. ${plainLabel(step.title)}`}
                         aria-current={index === current ? 'step' : undefined}
                         className={`h-2 flex-1 rounded-full ${index <= current ? 'bg-blue-500' : 'bg-gray-200 dark:bg-gray-600'}`}
                     />
