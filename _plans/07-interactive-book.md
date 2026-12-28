@@ -36,4 +36,4 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Interpretability
 - [x] Glossary and search
 - [x] Project: build a tiny GPT
-- [ ] Further passes over the thinnest pages
+- [x] Further passes over the thinnest pages (first pass: 12 pages)

@@ -28,6 +28,18 @@ The numbers are idealised. Real systems reach perhaps half. For a single user, m
 - **Repeated beginnings can be saved.** If many requests start with the same instructions, their KV-cache can be stored and reused. This is called *prompt caching*.
 - **Streaming feels faster.** The total time is the same, but reading can begin after the first token.
 
+## An answer with a stopwatch
+
+Suppose a server reads 5,000 tokens per second and writes 40. The prompt has 2,000 tokens, the answer 300:
+
+| Case | Reading | Writing | Total |
+|---|---|---|---|
+| As described | 0.4 s | 7.5 s | 7.9 s |
+| Half the prompt | 0.2 s | 7.5 s | 7.7 s |
+| Half the answer | 0.4 s | 3.75 s | 4.15 s |
+
+"Answer in three sentences" is therefore one of the most effective ways to make a system faster. With very long documents the picture turns around: reading 200,000 tokens would take 40 seconds here before the first word appears.
+
 :::quiz
 A model answers a very long document with a single word. Which phase takes most of the time?
 - [x] Prefill

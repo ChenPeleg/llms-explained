@@ -26,6 +26,16 @@ One badly missed word is enough to ruin the result. Set a single probability to 
 - **It rewards imitation, not truth.** A model that predicts widespread mistakes well gets a good value.
 - **After fine-tuning it loses its meaning.** A helpful assistant writes differently from the internet, so its perplexity on web text gets worse, although it has become more useful.
 
+## By hand
+
+A model reads four words and gives the right ones the probabilities 0.5, 0.25, 0.1 and 0.5. Multiply them: 0.00625. Now take the fourth root, because there were four words, and turn it over:
+
+$$
+0.00625^{-1/4} \approx 3.6
+$$
+
+On average, the model hesitated between three or four words. If it had given the third word only 0.01 instead of 0.1, the result would be 6.3. One surprise in four words almost doubles the perplexity.
+
 :::quiz
 A model gives each right word a probability of 1/4. What is its perplexity?
 - [ ] 0.25

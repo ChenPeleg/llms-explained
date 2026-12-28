@@ -34,6 +34,16 @@ In a language model it is the same idea. In [attention](/attention/self-attentio
 
 Long vectors produce large dot products, even at a moderate angle. If only the *direction* is to count, divide by both lengths. What remains is $\cos\theta$, the [cosine similarity](/embeddings/cosine-similarity).
 
+## Many at once
+
+Usually one vector is compared not with a single other, but with thousands. Write them below each other as the rows of a [matrix](/math/matrices), and a single multiplication returns all the results:
+
+$$
+\begin{pmatrix} 4 & 2 & 1 \\ 0 & 1 & 5 \end{pmatrix} \begin{pmatrix} 5 \\ 1 \\ 0 \end{pmatrix} = \begin{pmatrix} 22 \\ 1 \end{pmatrix}
+$$
+
+These are the two films from above, compared with our viewer in one go. Graphics cards are built for exactly this calculation. That is a large part of the reason why language models can be so big.
+
 :::quiz
 What is $(1, 2, 0) \cdot (3, -1, 5)$?
 - [x] 1

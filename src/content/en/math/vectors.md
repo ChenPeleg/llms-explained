@@ -39,6 +39,16 @@ In language models, vectors have hundreds or thousands of numbers. Nobody can pi
 
 One thing is different, though: in high dimensions there is an enormous amount of room. Two random arrows are almost always nearly at right angles. This allows a model to store [many meanings](/embeddings) without them getting in each other's way.
 
+## How far apart are two vectors?
+
+Subtract one from the other, and calculate the length of what is left. For $(5, 6)$ and $(2, 2)$:
+
+$$
+(5, 6) - (2, 2) = (3, 4), \qquad \lVert (3, 4) \rVert = 5
+$$
+
+The difference is an arrow too: it leads from the second point to the first. In [word vectors](/embeddings/analogies), such arrows carry meaning. The arrow from *man* to *woman* is similar to the one from *king* to *queen*.
+
 :::quiz
 What is $3 \cdot (1, 2) + (0, 1)$?
 - [ ] (3, 3)

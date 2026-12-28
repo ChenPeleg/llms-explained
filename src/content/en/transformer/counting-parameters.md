@@ -36,6 +36,19 @@ Multiply by the bytes per number:
 
 This is for the weights alone. Running the model also needs room for the [KV-cache](/attention/kv-cache), and training needs several times more, for gradients and optimizer state.
 
+## GPT-2 by hand
+
+The smallest GPT-2 has $V = 50257$, $d = 768$, $L = 12$ and a context of 1,024 tokens:
+
+| Part | Calculation | Result |
+|---|---|---|
+| Blocks | $12 \cdot 12 \cdot 768^2$ | 84.9 million |
+| Vocabulary | $50257 \cdot 768$ | 38.6 million |
+| Positions | $1024 \cdot 768$ | 0.8 million |
+| Together | | 124.3 million |
+
+The exact number is 124.4 million. The missing 0.1 million are biases and normalisation. Note how large the vocabulary is here: almost a third of the model. In GPT-3 it is less than half a percent, because the blocks grow with $d^2$ and the vocabulary only with $d$.
+
 :::quiz
 You double the width $d$ and keep everything else. What happens to the size of the blocks?
 - [ ] It doubles

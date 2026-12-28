@@ -36,6 +36,17 @@ This is the **chain rule of probability**. It is the reason why a model that can
 
 The **expected value** is the average after very many draws. Multiply each value by its probability and add up. For a die: $(1 + 2 + 3 + 4 + 5 + 6) / 6 = 3.5$.
 
+## Do not turn it around
+
+$P(A \mid B)$ and $P(B \mid A)$ are two different things, and mixing them up is one of the most common mistakes of all. An example with invented numbers: a detector recognises 90% of the essays written by an AI, and wrongly suspects 5% of those written by people. Of 1,000 essays, 100 come from an AI.
+
+| | From an AI | From people |
+|---|---|---|
+| Essays | 100 | 900 |
+| Suspected | 90 | 45 |
+
+135 essays are suspected, and 90 of them rightly. So $P(\text{AI} \mid \text{suspected}) = 90 / 135 \approx 67\%$, not 90%. One suspicion in three is wrong. The rarer the thing you are looking for, the worse it gets.
+
 :::quiz
 A model says: $P(\text{a}) = 0.5$ and $P(\text{dog} \mid \text{a}) = 0.2$. How probable is "a dog"?
 - [ ] 0.7

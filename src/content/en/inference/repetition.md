@@ -26,6 +26,18 @@ Some repetition is *necessary*. Words like "the" return in every sentence. A pro
 
 That is why it is best to begin with sampling, meaning some temperature and top-p, which breaks most loops on its own. Larger and better trained models rarely need penalties at all.
 
+## The penalties in numbers
+
+Three words are up for choice. We use a presence penalty of 0.4 and a frequency penalty of 0.3:
+
+| Word | Appeared | Score before | Score after |
+|---|---|---|---|
+| moon | twice | 3.0 | $3.0 - 0.4 - 2 \cdot 0.3 = 2.0$ |
+| dog | never | 2.5 | 2.5 |
+| roof | once | 2.0 | $2.0 - 0.4 - 0.3 = 1.3$ |
+
+Before, "moon" would have won for the third time. Now "dog" leads. But the penalty does not know *why* a word was repeated. If the story really was about the moon, it has just made the text worse.
+
 :::quiz
 You generate code and get strange variable names that keep changing. What might be the cause?
 - [ ] The temperature is 0
