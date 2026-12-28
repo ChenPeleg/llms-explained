@@ -943,6 +943,37 @@ export const PARTS: Part[] = [
                     },
                 ],
             },
+            {
+                id: 'interpretability',
+                emoji: '🔬',
+                title: text('Interpretability', 'פרשנות מודלים'),
+                description: text(
+                    'Looking inside a model to find out how it reaches its answers.',
+                    'להסתכל לתוך המודל ולגלות איך הוא מגיע לתשובות.'
+                ),
+                sections: [
+                    {
+                        slug: 'probes',
+                        title: text(
+                            'Probes: What Is in There?',
+                            'גששים: מה נמצא שם?'
+                        ),
+                    },
+                    {
+                        slug: 'superposition',
+                        title: text('Superposition', 'סופרפוזיציה'),
+                    },
+                    {
+                        slug: 'features',
+                        title: text(
+                            'Features: Untangling Concepts',
+                            'מאפיינים: להפריד מושגים'
+                        ),
+                    },
+                    { slug: 'circuits', title: text('Circuits', 'מעגלים') },
+                    { slug: 'steering', title: text('Steering', 'היגוי') },
+                ],
+            },
         ],
     },
 ];

@@ -21,7 +21,7 @@ In 2025, Anthropic tested reasoning models in this way. Claude 3.7 Sonnet reveal
 - **But do not punish it.** If you train a model not to write down "bad thoughts", it may go on doing the same thing and merely stop writing it down.
 
 :::key A witness, not a recording
-A train of thought is like a witness statement: valuable, often true, but not proof. If you want to know what really happens inside, you have to look at the [calculation itself](/transformer/residual-stream).
+A train of thought is like a witness statement: valuable, often true, but not proof. If you want to know what really happens inside, you have to look at the [calculation itself](/interpretability).
 :::
 
 :::quiz
