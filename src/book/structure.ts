@@ -797,6 +797,40 @@ export const PARTS: Part[] = [
                 ],
             },
             {
+                id: 'multimodal',
+                emoji: '🖼️',
+                title: text('Multimodal Models', 'מודלים רב-אופניים'),
+                description: text(
+                    'How the same architecture learns to see, hear and draw.',
+                    'איך אותה ארכיטקטורה לומדת לראות, לשמוע ולצייר.'
+                ),
+                sections: [
+                    {
+                        slug: 'images-to-tokens',
+                        title: text('From Image to Tokens', 'מתמונה לטוקנים'),
+                    },
+                    {
+                        slug: 'clip',
+                        title: text(
+                            'CLIP: Images Meet Words',
+                            'CLIP: תמונות פוגשות מילים'
+                        ),
+                    },
+                    {
+                        slug: 'vision-language',
+                        title: text('Models That See', 'מודלים שרואים'),
+                    },
+                    {
+                        slug: 'sound',
+                        title: text('Sound and Speech', 'צליל ודיבור'),
+                    },
+                    {
+                        slug: 'image-generation',
+                        title: text('Generating Images', 'ליצור תמונות'),
+                    },
+                ],
+            },
+            {
                 id: 'serving',
                 emoji: '🚀',
                 title: text('Serving and Quantization', 'הגשה וקוונטיזציה'),
