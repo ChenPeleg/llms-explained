@@ -29,6 +29,17 @@ Fine-tuning sounds tempting: your own model, tailored to your task. But it is of
 Before you begin, collect 50 to 100 realistic test cases. Without them, you cannot tell whether fine-tuning has improved anything, or whether a good prompt would have been enough.
 :::
 
+## Does it pay off?
+
+Examples in the prompt have to be paid for with every request. A fine-tuned model no longer needs them. A calculation with invented numbers: the examples take 2,000 tokens, a million tokens cost half a dollar, and preparing the data and training cost 5,000 dollars.
+
+| Requests per day | Saved per day | Paid back after |
+|---|---|---|
+| 1,000 | 1 dollar | almost 14 years |
+| 100,000 | 100 dollars | 50 days |
+
+With few requests, the long prompt is the better deal. And do not forget what comes later: when a better base model appears, you have to fine-tune again, while a prompt often moves over with small changes.
+
 :::quiz
 A chatbot should answer questions about prices that change every week. What fits best?
 - [ ] Fine-tune weekly

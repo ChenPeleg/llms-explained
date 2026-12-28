@@ -37,12 +37,14 @@ The checklist is in `07-interactive-book.md`. How to write pages and demos is in
 | #49          | New: Interpretability                                                           |
 | #50          | New: Glossary and search                                                        |
 | #51          | New chapter: Project, a tiny GPT                                                |
+| #52          | Worked examples in numbers on the 12 thinnest pages                             |
 
 ## Missing
 
 ### 1. Not started
 
-- **Further passes over the thinnest pages.**
+Nothing from the plan. An idea for later: the overview pages of the chapters are short on purpose, but many
+section pages could get worked examples like those of #52.
 
 ### 2. Should be checked
 
@@ -57,6 +59,8 @@ The checklist is in `07-interactive-book.md`. How to write pages and demos is in
     - Not confirmed at all: that the links to Shannon's paper (Harvard), modelcontextprotocol.io and the
       llama.cpp repository open. Open these once in a browser.
     - Not checked: figures in the chapters before #39, and general statements without a source.
+- **The project chapter** (#51): all its results come from real runs of `examples/tiny-gpt/gpt.py` with
+  PyTorch 2.15 on a processor. Each variant was run once. It was not tried on a graphics card.
 - **Hebrew.** No native speaker has proofread it.
 - **Demos.** The tests make sure that each one renders without errors, and the calculations in the helper
   modules are tested. Most were looked at only in their starting state, not clicked through.

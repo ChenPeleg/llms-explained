@@ -23,6 +23,20 @@ The debate is not settled, and both sides have a point.
 Total loss is easy to predict. Individual abilities are not. This is why new models are tested so thoroughly, including for dangerous abilities.
 :::
 
+## The same progress, measured twice
+
+Five models, each a little better than the last. The task has ten steps:
+
+| Each step right | Whole task right |
+|---|---|
+| 50% | 0.1% |
+| 70% | 3% |
+| 80% | 11% |
+| 90% | 35% |
+| 95% | 60% |
+
+Read only the right column, and the first two models "cannot do it" and the last one suddenly can. Read the left column, and nothing sudden happened at all. So when someone reports a leap, ask first: would a measure that also counts partly right answers show it too?
+
 :::quiz
 A task has 20 steps, and the model masters each with 90%. How often is the entire answer correct?
 - [ ] About 90%

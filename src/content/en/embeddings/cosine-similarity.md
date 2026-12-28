@@ -36,6 +36,18 @@ If all vectors have length 1, all three give the *same ranking*. That is why man
 A cosine of 0.7 may be high in one model and ordinary in another. Compare scores only within the same model, and choose thresholds by testing on your own data.
 :::
 
+## When length misleads
+
+We search with the vector $(2, 1)$ and have three documents:
+
+| Document | Dot product | Cosine |
+|---|---|---|
+| $(4, 2)$ | 10 | 1.00 |
+| $(1, 3)$ | 5 | 0.71 |
+| $(10, -2)$ | 18 | 0.79 |
+
+The dot product puts the third document first, only because its vector is long. The cosine chooses the first one, which points in exactly the same direction. If you see the same few documents at the top of every search, look at their lengths.
+
 :::quiz
 Vector $b$ is exactly $10 \cdot a$. What is their cosine similarity?
 - [ ] 10

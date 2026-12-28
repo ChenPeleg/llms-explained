@@ -34,6 +34,18 @@ Make the preferred answer more likely and the rejected one less likely, each com
 
 There are many variants, such as IPO, KTO (which needs only thumbs up or down instead of pairs) and ORPO.
 
+## One pair in numbers
+
+With $\beta = 1$, only two ratios count: how much more or less likely each answer has become.
+
+| Situation | Preferred answer | Rejected answer | Loss |
+|---|---|---|---|
+| At the start | 2% | 4% | 0.69 |
+| As hoped | 3% | 2% | 0.29 |
+| Both fall | 1% | 0.5% | 0.22 |
+
+The last row is the weakness from above. The preferred answer is now only *half* as likely as at the start, and still the loss is the lowest of all, because the rejected one fell to an eighth. The probability that was lost has moved to other answers that nobody has judged.
+
 :::quiz
 What does DPO not need?
 - [ ] Pairs of better and worse answers
