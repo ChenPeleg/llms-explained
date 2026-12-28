@@ -619,10 +619,10 @@ export const PARTS: Part[] = [
             {
                 id: 'finetuning',
                 emoji: '🎛️',
-                title: text('Fine-Tuning', 'כיוונון עדין', 'الضبط الدقيق'),
+                title: text('Fine-Tuning', 'כוונון עדין', 'الضبط الدقيق'),
                 description: text(
                     'Supervised fine-tuning, reward models, and proximal policy optimisation.',
-                    'כיוונון עדין מונחה, מודלי תגמול ו-PPO.'
+                    'כוונון עדין מונחה, מודלי תגמול ו-PPO.'
                 ),
                 sections: [
                     {

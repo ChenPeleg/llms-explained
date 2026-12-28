@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router';
 import BookNav from '../book/BookNav';
+import { useLocalized } from '../book/localized';
 import { useTheme } from '../hooks/useTheme';
 import { useTranslate } from '../hooks/useTranslate';
 import LanguageSwitcher from './LanguageSwitcher';
@@ -32,6 +33,23 @@ const MoonIcon = () => (
         aria-hidden="true"
     >
         <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+    </svg>
+);
+
+const SearchIcon = () => (
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        className="h-5 w-5"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        aria-hidden="true"
+    >
+        <path
+            strokeLinecap="round"
+            strokeWidth={2}
+            d="M16 16l5 5M18 10.5a7.5 7.5 0 11-15 0 7.5 7.5 0 0115 0z"
+        />
     </svg>
 );
 
@@ -78,6 +96,7 @@ const MenuIcon = ({ open }: { open: boolean }) =>
 const Navbar = () => {
     const { theme, setTheme } = useTheme();
     const { t } = useTranslate();
+    const { l } = useLocalized();
     const [mobileOpen, setMobileOpen] = useState(false);
 
     return (
@@ -87,13 +106,21 @@ const Navbar = () => {
                     {/* Logo */}
                     <NavLink
                         to="/"
-                        className="text-xl font-bold text-gray-900 hover:text-blue-600 dark:text-gray-100 dark:hover:text-blue-400"
+                        className="text-base font-bold whitespace-nowrap text-gray-900 hover:text-blue-600 sm:text-xl dark:text-gray-100 dark:hover:text-blue-400"
                     >
                         {t('app_title')}
                     </NavLink>
 
                     {/* Right controls */}
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center sm:gap-2">
+                        <NavLink
+                            to="/search"
+                            aria-label={l('Search', 'חיפוש', 'بحث')}
+                            className="rounded-md p-2 text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700"
+                            onClick={() => setMobileOpen(false)}
+                        >
+                            <SearchIcon />
+                        </NavLink>
                         <LanguageSwitcher />
                         <button
                             type="button"
