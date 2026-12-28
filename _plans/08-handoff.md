@@ -5,7 +5,7 @@ The checklist is in `07-interactive-book.md`. How to write pages and demos is in
 
 ## State in short
 
-- The site is now a book with 19 chapters and 157 pages, each in English and Hebrew, with 128 interactive demos.
+- The site is now a book with 20 chapters and 163 pages, each in English and Hebrew, with 134 interactive demos.
 - Arabic has a translated interface, but the pages themselves fall back to English.
 - Everything in the table below is merged, or is merged together with this version of the file.
 
@@ -34,13 +34,12 @@ The checklist is in `07-interactive-book.md`. How to write pages and demos is in
 | #46          | New: Reasoning Models                                                           |
 | #47          | Facts and links checked, four figures corrected                                 |
 | #48          | New: Multimodal Models                                                          |
+| #49          | New: Interpretability                                                           |
 
 ## Missing
 
 ### 1. Not started
 
-- **Interpretability:** new chapter. Several pages already touch on it: `attention/what-heads-learn`,
-  `transformer/output-layer` (logit lens), `transformer/residual-stream`, `safety/refusals`. Link them to it.
 - **Glossary and search.**
 - **Project: build a tiny GPT.**
 - **Further passes over the thinnest pages.**

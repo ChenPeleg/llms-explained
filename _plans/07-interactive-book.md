@@ -33,7 +33,7 @@ Topic ideas for the new chapters are in `06-curriculum-expansion-plan.md`.
 - [x] New chapter: Retrieval, tools and agents
 - [x] New chapter: Reasoning models
 - [x] New chapter: Multimodal models
-- [ ] New chapter: Interpretability
+- [x] New chapter: Interpretability
 - [ ] Glossary and search
 - [ ] Project: build a tiny GPT
 - [ ] Further passes over the thinnest pages
