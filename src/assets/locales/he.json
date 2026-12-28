@@ -9,7 +9,7 @@
   "nav_training": "אימון",
   "nav_inference": "הסקה",
   "nav_scaling": "חוקי קנה מידה",
-  "nav_finetuning": "כיוונון עדין",
+  "nav_finetuning": "כוונון עדין",
   "dark_mode_toggle": "החלף מצב כהה",
   "theme_dark": "כהה",
   "theme_light": "בהיר",
@@ -23,6 +23,6 @@
   "home_topic_training_desc": "יעדי אימון מקדים כגון חיזוי הטוקן הבא ומידול שפה ממוסך.",
   "home_topic_inference_desc": "טמפרטורה, top-k, top-p ואסטרטגיות פענוח חמדני.",
   "home_topic_scaling_desc": "Chinchilla ואימון אופטימלי מבחינת חישוב — מה קורה כשמגדילים.",
-  "home_topic_finetuning_desc": "כיוונון עדין מפוקח, מודלי תגמול ואופטימיזציה של מדיניות קרובה.",
+  "home_topic_finetuning_desc": "כוונון עדין מפוקח, מודלי תגמול ואופטימיזציה של מדיניות קרובה.",
   "dive_deeper": "להעמקה נוספת"
 }

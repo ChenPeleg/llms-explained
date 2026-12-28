@@ -35,12 +35,12 @@ The checklist is in `07-interactive-book.md`. How to write pages and demos is in
 | #47          | Facts and links checked, four figures corrected                                 |
 | #48          | New: Multimodal Models                                                          |
 | #49          | New: Interpretability                                                           |
+| #50          | New: Glossary and search                                                        |
 
 ## Missing
 
 ### 1. Not started
 
-- **Glossary and search.**
 - **Project: build a tiny GPT.**
 - **Further passes over the thinnest pages.**
 
