@@ -4,7 +4,7 @@
 
 Broaden the site from an introduction to core LLM mechanics into a guided, end-to-end curriculum: how models are built, adapted, evaluated, served, and used. Expand the existing chapters with more depth while adding new chapters for important topics that are currently absent.
 
-This document is a roadmap only. It does not authorize implementation as part of this task.
+**Status:** the chapters below are written. The checklist is in `07-interactive-book.md`, which also records what was decided differently, such as Arabic falling back to English. This file is kept for its topic ideas.
 
 ## Guiding Principles
 
@@ -164,7 +164,6 @@ Potential learning aids: a request timeline and a simple latency/throughput trad
 - Map current pages to learning outcomes and identify overlap, missing prerequisites, and terminology inconsistencies.
 - Agree on the target audience and the intended depth for each chapter.
 - Define the final chapter names, routes, ownership, and cross-links before drafting content.
-- Resolve the tokenization subtopic route divergence recorded in `02-sub-categories.md`.
 
 ### Phase 2 — Deepen the Existing Curriculum
 
