@@ -35,7 +35,7 @@ DeepMind אימנה קודם את *Gopher*, עם 280 מיליארד פרמטרי
 | Chinchilla | 70 מיליארד | 1,400 מיליארד | 20 |
 
 :::details למה המחקר הקודם טעה?
-הקבוצה של Kaplan המליצה להשקיע את רוב הגידול במודל. סיבה מרכזית להבדל הייתה קצב הלמידה: הם השתמשו באותו [לוח זמנים](/training/learning-rate) להרצות באורכים שונים. הרצות קצרות הסתיימו לפני שהקצב ירד, ולכן הנתונים נראו פחות מועילים ממה שהם.
+הקבוצה של Kaplan המליצה להשקיע את רוב הגידול במודל. ב-DeepMind חשדו בקצב הלמידה: הקבוצה של Kaplan השתמשה ב[לוח זמנים](/training/learning-rate) אחד לכל ההרצות, בלי קשר לאורכן. שני מחקרים מאוחרים יותר שחזרו את ההשוואה ומצאו סיבות אחרות. המודלים המוקדמים היו קטנים, ובגודל כזה חשוב מאוד אם סופרים את טבלאות אוצר המילים ואת השכבה האחרונה, שהקבוצה של Kaplan השמיטה. גם שלב החימום היה ארוך מדי למודלים הקטנים ביותר. אחרי תיקון של נקודות כאלה, התוצאות מתיישבות עם Chinchilla.
 :::
 
 :::note על המספרים בהדגמה
@@ -54,3 +54,5 @@ DeepMind אימנה קודם את *Gopher*, עם 280 מיליארד פרמטרי
 
 - Hoffmann and colleagues (2022), [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)
 - Besiroglu and colleagues (2024), [Chinchilla Scaling: A Replication Attempt](https://arxiv.org/abs/2404.10102)
+- Porian and colleagues (2024), [Resolving Discrepancies in Compute-Optimal Scaling of Language Models](https://arxiv.org/abs/2406.19146)
+- Pearce & Song (2024), [Reconciling Kaplan and Chinchilla Scaling Laws](https://arxiv.org/abs/2406.12907)

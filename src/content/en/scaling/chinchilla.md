@@ -35,7 +35,7 @@ DeepMind had previously trained *Gopher*, with 280 billion parameters and 300 bi
 | Chinchilla | 70 billion | 1,400 billion | 20 |
 
 :::details Why was the earlier study wrong?
-Kaplan's group had recommended putting most of an increase into the model. A main cause of the difference was the learning rate: they used the same [schedule](/training/learning-rate) for runs of different length. Shorter runs ended before the rate had come down, and so data appeared less useful than it is.
+Kaplan's group had recommended putting most of an increase into the model. DeepMind suspected the learning rate: Kaplan's group had used one [schedule](/training/learning-rate) for all runs, whatever their length. Two later studies rebuilt the comparison and found other causes. The early models were small, and at that size it matters a lot whether the vocabulary tables and the last layer are counted, which Kaplan's group had left out. The warmup was also too long for the smallest models. With such points corrected, the results agree with Chinchilla.
 :::
 
 :::note About the numbers in the demo
@@ -54,3 +54,5 @@ You have a budget for 10 billion parameters and 50 billion tokens. What would Ch
 
 - Hoffmann and colleagues (2022), [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)
 - Besiroglu and colleagues (2024), [Chinchilla Scaling: A Replication Attempt](https://arxiv.org/abs/2404.10102)
+- Porian and colleagues (2024), [Resolving Discrepancies in Compute-Optimal Scaling of Language Models](https://arxiv.org/abs/2406.19146)
+- Pearce & Song (2024), [Reconciling Kaplan and Chinchilla Scaling Laws](https://arxiv.org/abs/2406.12907)

@@ -9,7 +9,7 @@
 | Llama 2 7B (2023) | 7 billion | 2 trillion | 286 |
 | Llama 3 8B (2024) | 8 billion | 15 trillion | 1,875 |
 
-These models read ten to a hundred times more than the rule suggests. That is not a mistake. It is a different goal.
+The later models read about seven to ninety times more than the rule suggests. That is not a mistake. It is a different goal.
 
 ## Add training and use together
 
