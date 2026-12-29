@@ -25,7 +25,7 @@ The single vector has a fixed size. Five words fit easily. Fifty words, with nam
 
 :::widget Bottleneck
 
-Measurements at the time confirmed it: quality dropped steadily as sentences got longer.
+Kyunghyun Cho and colleagues measured it in 2014: the quality of their network dropped quickly as sentences got longer. Sutskever's larger network, with its reversed input, held up much better, but it needed 8,000 numbers for each sentence.
 
 ## The way out
 

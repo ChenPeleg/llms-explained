@@ -49,7 +49,7 @@ section pages could get worked examples like those of #52.
 ### 2. Should be checked
 
 - **Facts and links** (checked on 2026-12-28).
-    - All 181 arXiv links in the book lead to the intended paper.
+    - All arXiv links in the book lead to the intended paper.
     - In the chapters from #39 on, the main figures were compared with the papers or with search results that
       quote them. Four were wrong and are corrected: alignment faking (14%, not 12%), GSM1k (up to 8 points,
       not 13), FineWeb-Edu (about 460,000 rated pages, not half a million) and R1-Zero (78%, not 71%, in the
@@ -58,7 +58,12 @@ section pages could get worked examples like those of #52.
       Common Crawl, City University (BM25), OpenAI, Princeton (Broder), Simon Willison, USENIX and vLLM.
     - Not confirmed at all: that the links to Shannon's paper (Harvard), modelcontextprotocol.io and the
       llama.cpp repository open. Open these once in a browser.
-    - Not checked: figures in the chapters before #39, and general statements without a source.
+    - In the chapters before #39 (checked on 2026-12-29), the main figures were compared with about 50 of the
+      cited papers, the token counts were recomputed with the real tokenizers, and dates in the history were
+      looked up. Corrected: why Kaplan's scaling law differed from Chinchilla's (later studies refuted the
+      explanation in the book), how far small models exceed the Chinchilla rule (7 to 90 times, not 10 to 100),
+      the 1958 perceptron (first public showing, not first simulation) and the long-sentence results of seq2seq.
+    - Not checked: general statements without a source, and figures inside demos that are labelled as toy numbers.
 - **The project chapter** (#51): all its results come from real runs of `examples/tiny-gpt/gpt.py` with
   PyTorch 2.15 on a processor. Each variant was run once. It was not tried on a graphics card.
 - **Hebrew.** No native speaker has proofread it.

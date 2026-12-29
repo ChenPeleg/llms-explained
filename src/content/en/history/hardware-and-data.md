@@ -2,7 +2,7 @@ Ideas get the credit, but hardware and data often decided *when* an idea could w
 
 ## From one machine per lab to many chips per model
 
-- **1958.** The perceptron was first simulated on an IBM 704, a room-sized computer capable of thousands of operations per second.
+- **1958.** The perceptron was first shown in public, simulated on an IBM 704, a room-sized computer capable of thousands of operations per second.
 - **1990s.** LeCun's digit reader ran on workstations and early signal-processing chips. Networks had tens of thousands of weights.
 - **2012.** AlexNet used two gaming GPUs, together capable of trillions of operations per second.
 - **2016.** Google announced the TPU, a chip designed specifically for neural networks.
